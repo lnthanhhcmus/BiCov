@@ -1,4 +1,4 @@
-# BiCoV: Bidirectional Video Captioning via ComplEx-Enhanced Knowledge Graph Reasoning
+# Bidirectional Video Captioning via ComplEx-Enhanced Knowledge Graph Reasoning
 
 This repository provides the official implementation of **BiCoV**, proposed in the manuscript:
 
