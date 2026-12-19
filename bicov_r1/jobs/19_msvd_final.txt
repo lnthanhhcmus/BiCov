@@ -1,0 +1,13 @@
+# 14/12 13:35, notebook A after the sandbox was reclaimed. ComplEx-N3 is the final model (decided 14/12 12:07).
+# Seeds 4 and 5 of the final model, then the decoder / pathway / fusion ablations around it.
+msvd_cxn3_s4 | --dataset MSVD --seed 4 --rel cxn3
+msvd_cxn3_s5 | --dataset MSVD --seed 5 --rel cxn3
+msvd_cxn3_fwdonly_s1 | --dataset MSVD --seed 1 --rel cxn3 --decoder fwd
+msvd_cxn3_relback_s1 | --dataset MSVD --seed 1 --rel cxn3 --rel_backward
+msvd_cxn3_fwdonly_s2 | --dataset MSVD --seed 2 --rel cxn3 --decoder fwd
+msvd_cxn3_relback_s2 | --dataset MSVD --seed 2 --rel cxn3 --rel_backward
+msvd_cxn3_fwdonly_s3 | --dataset MSVD --seed 3 --rel cxn3 --decoder fwd
+msvd_cxn3_relback_s3 | --dataset MSVD --seed 3 --rel cxn3 --rel_backward
+msvd_cxn3_meanpool_s1 | --dataset MSVD --seed 1 --rel cxn3 --fusion meanpool
+msvd_cxn3_concat_s1 | --dataset MSVD --seed 1 --rel cxn3 --fusion concat
+msvd_cxn3x_s1 | --dataset MSVD --seed 1 --rel cxn3 --extra_beams 1,5 --extra_noise 10,30,50,100 --extra_shuffle 3 --extra_r2l

@@ -1,0 +1,14 @@
+# 13/12, notebook B, 2 workers (the 6-at-a-time night run was lost when the sandbox was reclaimed after 5 h). cxn3 needs kge_n3.py on MSRVTT first.
+msrvtt_full_s1 | --dataset MSRVTT --seed 1
+msrvtt_nokg_s1 | --dataset MSRVTT --seed 1 --rel none
+msrvtt_full_s2 | --dataset MSRVTT --seed 2
+msrvtt_nokg_s2 | --dataset MSRVTT --seed 2 --rel none
+msrvtt_full_s3 | --dataset MSRVTT --seed 3
+msrvtt_nokg_s3 | --dataset MSRVTT --seed 3 --rel none
+msrvtt_cxn3_s1 | --dataset MSRVTT --seed 1 --rel cxn3
+msrvtt_transe50_s1 | --dataset MSRVTT --seed 1 --rel relation
+msrvtt_cxn3_s2 | --dataset MSRVTT --seed 2 --rel cxn3
+msrvtt_transe50_s2 | --dataset MSRVTT --seed 2 --rel relation
+msrvtt_fwdonly_s1 | --dataset MSRVTT --seed 1 --decoder fwd
+msrvtt_meanpool_s1 | --dataset MSRVTT --seed 1 --fusion meanpool
+msrvtt_relback_s1 | --dataset MSRVTT --seed 1 --rel_backward

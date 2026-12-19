@@ -1,0 +1,10 @@
+# 14/12, notebook B, 1 worker. ComplEx-N3 seed 3 first (required), then the retrieved graph, then the remaining ablations.
+msrvtt_cxn3_s3 | --dataset MSRVTT --seed 3 --rel cxn3
+msrvtt_rkg_s1 | --dataset MSRVTT --seed 1 --rel rkgcx
+msrvtt_rkgboth_s1 | --dataset MSRVTT --seed 1 --rel rkgcx+cxn3
+msrvtt_rkg_s2 | --dataset MSRVTT --seed 2 --rel rkgcx
+msrvtt_rkgboth_s2 | --dataset MSRVTT --seed 2 --rel rkgcx+cxn3
+msrvtt_transe50_s2 | --dataset MSRVTT --seed 2 --rel relation
+msrvtt_fwdonly_s1 | --dataset MSRVTT --seed 1 --decoder fwd
+msrvtt_relback_s1 | --dataset MSRVTT --seed 1 --rel_backward
+msrvtt_meanpool_s1 | --dataset MSRVTT --seed 1 --fusion meanpool

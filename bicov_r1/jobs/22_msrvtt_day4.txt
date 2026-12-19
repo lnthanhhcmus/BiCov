@@ -1,0 +1,10 @@
+# 15/12, notebook B, 1 worker. Second seed of the single-seed ablations, then seeds 4 and 5 of the final model and of the no-KG model.
+msrvtt_cxn3_relback_s2 | --dataset MSRVTT --seed 2 --rel cxn3 --rel_backward
+msrvtt_cxn3_meanpool_s2 | --dataset MSRVTT --seed 2 --rel cxn3 --fusion meanpool
+msrvtt_cxn3_s4 | --dataset MSRVTT --seed 4 --rel cxn3
+msrvtt_nokg_s4 | --dataset MSRVTT --seed 4 --rel none
+msrvtt_cxn3_s5 | --dataset MSRVTT --seed 5 --rel cxn3
+msrvtt_nokg_s5 | --dataset MSRVTT --seed 5 --rel none
+msrvtt_cxn3_fwdonly_s3 | --dataset MSRVTT --seed 3 --rel cxn3 --decoder fwd
+msrvtt_cxn3_relback_s3 | --dataset MSRVTT --seed 3 --rel cxn3 --rel_backward
+msrvtt_cxn3_meanpool_s3 | --dataset MSRVTT --seed 3 --rel cxn3 --fusion meanpool

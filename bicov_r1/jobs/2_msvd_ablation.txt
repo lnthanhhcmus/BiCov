@@ -1,0 +1,25 @@
+# MSVD ablations asked by the reviewers, three seeds (run kg_tools.py embed first for cxind, transe100, cx50, cx200, cxnew) [12/12: cut to two seeds, GPU time]
+msvd_fwdonly_s1 | --dataset MSVD --seed 1 --decoder fwd
+msvd_relback_s1 | --dataset MSVD --seed 1 --rel_backward
+msvd_meanpool_s1 | --dataset MSVD --seed 1 --fusion meanpool
+msvd_concat_s1 | --dataset MSVD --seed 1 --fusion concat
+msvd_real_s1 | --dataset MSVD --seed 1 --c2r real
+msvd_realimag_s1 | --dataset MSVD --seed 1 --c2r realimag
+msvd_absphase_s1 | --dataset MSVD --seed 1 --c2r absphase
+msvd_cxind_s1 | --dataset MSVD --seed 1 --rel cxind
+msvd_transe100_s1 | --dataset MSVD --seed 1 --rel transe100
+msvd_cx50_s1 | --dataset MSVD --seed 1 --rel cx50
+msvd_cx200_s1 | --dataset MSVD --seed 1 --rel cx200
+msvd_cxnew_s1 | --dataset MSVD --seed 1 --rel cxnew
+msvd_fwdonly_s2 | --dataset MSVD --seed 2 --decoder fwd
+msvd_relback_s2 | --dataset MSVD --seed 2 --rel_backward
+msvd_meanpool_s2 | --dataset MSVD --seed 2 --fusion meanpool
+msvd_concat_s2 | --dataset MSVD --seed 2 --fusion concat
+msvd_real_s2 | --dataset MSVD --seed 2 --c2r real
+msvd_realimag_s2 | --dataset MSVD --seed 2 --c2r realimag
+msvd_absphase_s2 | --dataset MSVD --seed 2 --c2r absphase
+msvd_cxind_s2 | --dataset MSVD --seed 2 --rel cxind
+msvd_transe100_s2 | --dataset MSVD --seed 2 --rel transe100
+msvd_cx50_s2 | --dataset MSVD --seed 2 --rel cx50
+msvd_cx200_s2 | --dataset MSVD --seed 2 --rel cx200
+msvd_cxnew_s2 | --dataset MSVD --seed 2 --rel cxnew

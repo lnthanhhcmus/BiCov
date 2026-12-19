@@ -1,0 +1,9 @@
+# 15/12, notebook A. More seeds for the fusion ablation around the final model (ComplEx-N3), which had one seed only.
+msvd_cxn3_meanpool_s2 | --dataset MSVD --seed 2 --rel cxn3 --fusion meanpool
+msvd_cxn3_concat_s2 | --dataset MSVD --seed 2 --rel cxn3 --fusion concat
+msvd_cxn3_meanpool_s3 | --dataset MSVD --seed 3 --rel cxn3 --fusion meanpool
+msvd_cxn3_concat_s3 | --dataset MSVD --seed 3 --rel cxn3 --fusion concat
+msvd_cxn3_lam04_s2 | --dataset MSVD --seed 2 --rel cxn3 --lam 0.4
+msvd_cxn3_lam08_s2 | --dataset MSVD --seed 2 --rel cxn3 --lam 0.8
+msvd_cxn3_tri5_s2 | --dataset MSVD --seed 2 --rel cxn3 --max_triples 5
+msvd_cxn3_tri10_s2 | --dataset MSVD --seed 2 --rel cxn3 --max_triples 10

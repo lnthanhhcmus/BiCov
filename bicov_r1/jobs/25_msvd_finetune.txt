@@ -1,0 +1,4 @@
+# 15/12, notebook A. R2.10: ComplEx-N3 embeddings fine-tuned jointly with the captioner (they start from the pretrained values).
+msvd_cxn3_ft_s1 | --dataset MSVD --seed 1 --rel cxn3 --rel_ft
+msvd_cxn3_ft_s2 | --dataset MSVD --seed 2 --rel cxn3 --rel_ft
+msvd_cxn3_ft_s3 | --dataset MSVD --seed 3 --rel cxn3 --rel_ft

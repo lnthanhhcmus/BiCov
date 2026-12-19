@@ -1,0 +1,13 @@
+# MSVD hyperparameter sensitivity, two seeds [12/12: cut to one seed, GPU time]
+msvd_lam04_s1 | --dataset MSVD --seed 1 --lam 0.4
+msvd_lam05_s1 | --dataset MSVD --seed 1 --lam 0.5
+msvd_lam07_s1 | --dataset MSVD --seed 1 --lam 0.7
+msvd_lam08_s1 | --dataset MSVD --seed 1 --lam 0.8
+msvd_frames10_s1 | --dataset MSVD --seed 1 --frames 10
+msvd_frames20_s1 | --dataset MSVD --seed 1 --frames 20
+msvd_tri5_s1 | --dataset MSVD --seed 1 --max_triples 5
+msvd_tri10_s1 | --dataset MSVD --seed 1 --max_triples 10
+msvd_tri20_s1 | --dataset MSVD --seed 1 --max_triples 20
+msvd_ls00_s1 | --dataset MSVD --seed 1 --smoothing 0.0
+msvd_ls10_s1 | --dataset MSVD --seed 1 --smoothing 0.1
+msvd_ls20_s1 | --dataset MSVD --seed 1 --smoothing 0.2

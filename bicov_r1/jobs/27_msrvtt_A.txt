@@ -1,0 +1,5 @@
+# 15/12 evening, notebook A (MSR-VTT data staged to A, 2 workers). Fills cells not yet run on MSR-VTT:
+# concatenation fusion (Table 4) and a fourth seed of the originally trained ComplEx (Table 2).
+msrvtt_cxn3_concat_s1 | --dataset MSRVTT --seed 1 --rel cxn3 --fusion concat
+msrvtt_cxn3_concat_s2 | --dataset MSRVTT --seed 2 --rel cxn3 --fusion concat
+msrvtt_full_s4 | --dataset MSRVTT --seed 4 --rel complex

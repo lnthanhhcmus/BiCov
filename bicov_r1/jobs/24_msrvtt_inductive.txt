@@ -1,0 +1,3 @@
+# 15/12, notebook B, second queue (1 worker). R1.3 / R2.2 leakage on MSR-VTT: ComplEx-N3 trained on the training videos' triples only.
+msrvtt_cxn3ind_s1 | --dataset MSRVTT --seed 1 --rel cxn3ind
+msrvtt_cxn3ind_s2 | --dataset MSRVTT --seed 2 --rel cxn3ind

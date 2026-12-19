@@ -1,0 +1,11 @@
+# 15/12, notebook A, second queue (1 worker). Points still open for the reviewers, all around the final model (ComplEx-N3, BLIP-2):
+# R1.3 / R2.2 leakage: embedding trained on the triples of the training videos only (cxn3ind).
+# R2.11: other complex-to-real conversions. R2.5: embedding dimension.
+msvd_cxn3ind_s1 | --dataset MSVD --seed 1 --rel cxn3ind
+msvd_cxn3ind_s2 | --dataset MSVD --seed 2 --rel cxn3ind
+msvd_cxn3ind_s3 | --dataset MSVD --seed 3 --rel cxn3ind
+msvd_cxn3_real_s1 | --dataset MSVD --seed 1 --rel cxn3 --c2r real
+msvd_cxn3_realimag_s1 | --dataset MSVD --seed 1 --rel cxn3 --c2r realimag
+msvd_cxn3_absphase_s1 | --dataset MSVD --seed 1 --rel cxn3 --c2r absphase
+msvd_cxn3d50_s1 | --dataset MSVD --seed 1 --rel cxn3d50
+msvd_cxn3d200_s1 | --dataset MSVD --seed 1 --rel cxn3d200

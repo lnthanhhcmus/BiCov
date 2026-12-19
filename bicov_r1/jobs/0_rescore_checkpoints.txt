@@ -1,0 +1,11 @@
+# Saved checkpoints of the original code, scored with both protocols (no training)
+ckpt_msvd_01 | --dataset MSVD --vocab legacy --pe legacy --eval_ckpt {CKPT}/msvd_complex_01.pth
+ckpt_msvd_02 | --dataset MSVD --vocab legacy --pe legacy --eval_ckpt {CKPT}/msvd_complex_02.pth
+ckpt_msvd_03 | --dataset MSVD --vocab legacy --pe legacy --eval_ckpt {CKPT}/msvd_complex_03.pth
+ckpt_msvd_04 | --dataset MSVD --vocab legacy --pe legacy --eval_ckpt {CKPT}/msvd_complex_04.pth
+ckpt_msvd_05 | --dataset MSVD --vocab legacy --pe legacy --eval_ckpt {CKPT}/msvd_complex_05.pth
+ckpt_msrvtt_01 | --dataset MSRVTT --vocab legacy --pe legacy --eval_ckpt {CKPT}/msrvtt_complex_01.pth
+ckpt_msrvtt_02 | --dataset MSRVTT --vocab legacy --pe legacy --eval_ckpt {CKPT}/msrvtt_complex_02.pth
+ckpt_msrvtt_03 | --dataset MSRVTT --vocab legacy --pe legacy --eval_ckpt {CKPT}/msrvtt_complex_03.pth
+ckpt_msrvtt_04 | --dataset MSRVTT --vocab legacy --pe legacy --eval_ckpt {CKPT}/msrvtt_complex_04.pth
+ckpt_msrvtt_05 | --dataset MSRVTT --vocab legacy --pe legacy --eval_ckpt {CKPT}/msrvtt_complex_05.pth

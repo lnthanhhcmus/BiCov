@@ -1,0 +1,18 @@
+# MSVD: full model, without the graph, TransE (d=50 as stored), five seeds
+msvd_full_s1 | --dataset MSVD --seed 1 --extra_beams 1,5 --extra_noise 10,30,50,100 --extra_shuffle 3 --save_ckpt
+msvd_nokg_s1 | --dataset MSVD --seed 1 --rel none
+msvd_transe50_s1 | --dataset MSVD --seed 1 --rel relation
+msvd_full_pelegacy_s1 | --dataset MSVD --seed 1 --pe legacy
+msvd_full_original_s1 | --dataset MSVD --seed 1 --pe legacy --vocab legacy
+msvd_full_s2 | --dataset MSVD --seed 2 --extra_beams 1,5 --extra_noise 10,30,50,100 --extra_shuffle 3 --save_ckpt
+msvd_nokg_s2 | --dataset MSVD --seed 2 --rel none
+msvd_transe50_s2 | --dataset MSVD --seed 2 --rel relation
+msvd_full_s3 | --dataset MSVD --seed 3 --extra_beams 1,5 --extra_noise 10,30,50,100 --extra_shuffle 3 --save_ckpt
+msvd_nokg_s3 | --dataset MSVD --seed 3 --rel none
+msvd_transe50_s3 | --dataset MSVD --seed 3 --rel relation
+msvd_full_s4 | --dataset MSVD --seed 4 --extra_beams 1,5
+msvd_nokg_s4 | --dataset MSVD --seed 4 --rel none
+msvd_transe50_s4 | --dataset MSVD --seed 4 --rel relation
+msvd_full_s5 | --dataset MSVD --seed 5 --extra_beams 1,5
+msvd_nokg_s5 | --dataset MSVD --seed 5 --rel none
+msvd_transe50_s5 | --dataset MSVD --seed 5 --rel relation

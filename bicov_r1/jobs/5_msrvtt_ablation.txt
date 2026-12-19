@@ -1,0 +1,6 @@
+# MSR-VTT: the ablations that matter most, two seeds (run kg_tools.py embed first for cxind, transe100) [12/12: cut to one seed, GPU time]
+msrvtt_fwdonly_s1 | --dataset MSRVTT --seed 1 --decoder fwd
+msrvtt_relback_s1 | --dataset MSRVTT --seed 1 --rel_backward
+msrvtt_cxind_s1 | --dataset MSRVTT --seed 1 --rel cxind
+msrvtt_transe100_s1 | --dataset MSRVTT --seed 1 --rel transe100
+msrvtt_meanpool_s1 | --dataset MSRVTT --seed 1 --fusion meanpool

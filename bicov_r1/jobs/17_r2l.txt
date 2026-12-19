@@ -1,0 +1,6 @@
+# 14/12. Same configuration and seeds as the full model; adds test-time scoring with the backward memory taken from the best finished
+# backward caption (--extra_r2l). Training is deterministic for a seed, so the selected checkpoint equals that of msvd_full_s*.
+msvd_r2l_s1 | --dataset MSVD --seed 1 --extra_r2l
+msvd_irv2_r2l_s1 | --dataset MSVD --seed 1 --vis irv2 --extra_r2l
+msvd_r2l_s2 | --dataset MSVD --seed 2 --extra_r2l
+msvd_r2l_s3 | --dataset MSVD --seed 3 --extra_r2l

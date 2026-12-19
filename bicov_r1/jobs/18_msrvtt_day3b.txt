@@ -1,0 +1,11 @@
+# 14/12 10:00, notebook B after the sandbox was reclaimed at 08:40 (msrvtt_rkgboth_s1 lost at epoch 3). 1 worker.
+# ComplEx-N3 is now the reference on MSR-VTT (3 seeds, 60.0 CIDEr); the decoder and fusion ablations are run around it.
+msrvtt_cxn3_fwdonly_s1 | --dataset MSRVTT --seed 1 --rel cxn3 --decoder fwd
+msrvtt_cxn3_relback_s1 | --dataset MSRVTT --seed 1 --rel cxn3 --rel_backward
+msrvtt_cxn3_meanpool_s1 | --dataset MSRVTT --seed 1 --rel cxn3 --fusion meanpool
+msrvtt_transe50_s2 | --dataset MSRVTT --seed 2 --rel relation
+msrvtt_cxn3_fwdonly_s2 | --dataset MSRVTT --seed 2 --rel cxn3 --decoder fwd
+msrvtt_rkg_s2 | --dataset MSRVTT --seed 2 --rel rkgcx
+msrvtt_rkgboth_s1 | --dataset MSRVTT --seed 1 --rel rkgcx+cxn3
+msrvtt_cxn3_relback_s2 | --dataset MSRVTT --seed 2 --rel cxn3 --rel_backward
+msrvtt_rkg_s3 | --dataset MSRVTT --seed 3 --rel rkgcx

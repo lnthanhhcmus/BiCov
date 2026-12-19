@@ -1,0 +1,13 @@
+# 13/12 19:10. Follow-up to the first IRv2 ablations: forward-only decoder and relational features in both pathways, more seeds and on BLIP-2
+msvd_irv2_relback_s3 | --dataset MSVD --seed 3 --vis irv2 --rel_backward
+msvd_irv2_fwdonly_s3 | --dataset MSVD --seed 3 --vis irv2 --decoder fwd
+msvd_irv2_nokgfwd_s1 | --dataset MSVD --seed 1 --vis irv2 --rel none --decoder fwd
+msvd_irv2_fullx_s1 | --dataset MSVD --seed 1 --vis irv2 --extra_beams 1,5 --extra_noise 10,30,50,100 --extra_shuffle 3
+msvd_fwdonly_s1 | --dataset MSVD --seed 1 --decoder fwd
+msvd_relback_s1 | --dataset MSVD --seed 1 --rel_backward
+msvd_fwdonly_s2 | --dataset MSVD --seed 2 --decoder fwd
+msvd_relback_s2 | --dataset MSVD --seed 2 --rel_backward
+msvd_irv2_nokgfwd_s2 | --dataset MSVD --seed 2 --vis irv2 --rel none --decoder fwd
+msvd_fwdonly_s3 | --dataset MSVD --seed 3 --decoder fwd
+msvd_relback_s3 | --dataset MSVD --seed 3 --rel_backward
+msvd_irv2_nokgfwd_s3 | --dataset MSVD --seed 3 --vis irv2 --rel none --decoder fwd

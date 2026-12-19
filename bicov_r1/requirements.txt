@@ -1,0 +1,8 @@
+torch
+h5py
+numpy
+pycocoevalcap
+pandas
+# kg_tools.py embed (original PyKEEN recipe) also needs: pykeen
+# preproc_time.py (BLIP-2 timing) also needs: transformers accelerate pillow opencv-python
+# The PTB tokenizer and METEOR need Java (a JRE on the PATH).

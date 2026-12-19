@@ -1,0 +1,13 @@
+# 14/12. Hyper-parameter sensitivity around the final model (ComplEx-N3), one seed.
+msvd_cxn3_lam04_s1 | --dataset MSVD --seed 1 --rel cxn3 --lam 0.4
+msvd_cxn3_lam05_s1 | --dataset MSVD --seed 1 --rel cxn3 --lam 0.5
+msvd_cxn3_lam07_s1 | --dataset MSVD --seed 1 --rel cxn3 --lam 0.7
+msvd_cxn3_lam08_s1 | --dataset MSVD --seed 1 --rel cxn3 --lam 0.8
+msvd_cxn3_tri5_s1 | --dataset MSVD --seed 1 --rel cxn3 --max_triples 5
+msvd_cxn3_tri10_s1 | --dataset MSVD --seed 1 --rel cxn3 --max_triples 10
+msvd_cxn3_tri20_s1 | --dataset MSVD --seed 1 --rel cxn3 --max_triples 20
+msvd_cxn3_frames10_s1 | --dataset MSVD --seed 1 --rel cxn3 --frames 10
+msvd_cxn3_frames20_s1 | --dataset MSVD --seed 1 --rel cxn3 --frames 20
+msvd_cxn3_ls00_s1 | --dataset MSVD --seed 1 --rel cxn3 --smoothing 0.0
+msvd_cxn3_ls10_s1 | --dataset MSVD --seed 1 --rel cxn3 --smoothing 0.1
+msvd_cxn3_ls20_s1 | --dataset MSVD --seed 1 --rel cxn3 --smoothing 0.2

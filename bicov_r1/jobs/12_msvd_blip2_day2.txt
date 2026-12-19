@@ -1,0 +1,13 @@
+# 13/12, after list 11. Runs whose epoch selection predates the scoring fix (three reruns already reproduced the earlier numbers), then N3 embeddings on BLIP-2.
+msvd_full_s1 | --dataset MSVD --seed 1 --extra_beams 1,5 --extra_noise 10,30,50,100 --extra_shuffle 3 --save_ckpt
+msvd_full_s2 | --dataset MSVD --seed 2 --extra_beams 1,5 --extra_noise 10,30,50,100 --extra_shuffle 3 --save_ckpt
+msvd_full_s3 | --dataset MSVD --seed 3 --extra_beams 1,5 --extra_noise 10,30,50,100 --extra_shuffle 3 --save_ckpt
+msvd_nokg_s2 | --dataset MSVD --seed 2 --rel none
+msvd_transe50_s2 | --dataset MSVD --seed 2 --rel relation
+msvd_full_original_s1 | --dataset MSVD --seed 1 --pe legacy --vocab legacy
+msvd_cxn3_s1 | --dataset MSVD --seed 1 --rel cxn3
+msvd_cxn3_s2 | --dataset MSVD --seed 2 --rel cxn3
+msvd_cxn3_s3 | --dataset MSVD --seed 3 --rel cxn3
+msvd_transen3_s1 | --dataset MSVD --seed 1 --rel transen3
+msvd_transen3_s2 | --dataset MSVD --seed 2 --rel transen3
+msvd_transen3_s3 | --dataset MSVD --seed 3 --rel transen3

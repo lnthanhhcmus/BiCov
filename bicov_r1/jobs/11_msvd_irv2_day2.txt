@@ -1,0 +1,35 @@
+# 13/12, notebook A, 3 workers. The graph helps on Inception-ResNet-V2 features, so embedding comparison and ablations are run there.
+# Needs MSVD_irv2_*.h5 and the N3 embeddings from Round 1/molab_assets in <data>/MSVD/features.
+msvd_irv2_cxn3_s2 | --dataset MSVD --seed 2 --vis irv2 --rel cxn3
+msvd_irv2_transen3_s2 | --dataset MSVD --seed 2 --vis irv2 --rel transen3
+msvd_irv2_cxn3_s3 | --dataset MSVD --seed 3 --vis irv2 --rel cxn3
+msvd_irv2_transen3_s3 | --dataset MSVD --seed 3 --vis irv2 --rel transen3
+msvd_irv2_distmultn3_s1 | --dataset MSVD --seed 1 --vis irv2 --rel distmultn3
+msvd_irv2_distmultn3_s2 | --dataset MSVD --seed 2 --vis irv2 --rel distmultn3
+msvd_irv2_distmultn3_s3 | --dataset MSVD --seed 3 --vis irv2 --rel distmultn3
+msvd_irv2_transe50_s1 | --dataset MSVD --seed 1 --vis irv2 --rel relation
+msvd_irv2_transe50_s2 | --dataset MSVD --seed 2 --vis irv2 --rel relation
+msvd_irv2_transe50_s3 | --dataset MSVD --seed 3 --vis irv2 --rel relation
+# ablations on IRv2 + ComplEx (original embedding), seed 1 then seed 2
+msvd_irv2_fwdonly_s1 | --dataset MSVD --seed 1 --vis irv2 --decoder fwd
+msvd_irv2_relback_s1 | --dataset MSVD --seed 1 --vis irv2 --rel_backward
+msvd_irv2_meanpool_s1 | --dataset MSVD --seed 1 --vis irv2 --fusion meanpool
+msvd_irv2_concat_s1 | --dataset MSVD --seed 1 --vis irv2 --fusion concat
+msvd_irv2_real_s1 | --dataset MSVD --seed 1 --vis irv2 --c2r real
+msvd_irv2_realimag_s1 | --dataset MSVD --seed 1 --vis irv2 --c2r realimag
+msvd_irv2_absphase_s1 | --dataset MSVD --seed 1 --vis irv2 --c2r absphase
+msvd_irv2_tri5_s1 | --dataset MSVD --seed 1 --vis irv2 --max_triples 5
+msvd_irv2_tri10_s1 | --dataset MSVD --seed 1 --vis irv2 --max_triples 10
+msvd_irv2_cxn3ind_s1 | --dataset MSVD --seed 1 --vis irv2 --rel cxn3ind
+msvd_irv2_fwdonly_s2 | --dataset MSVD --seed 2 --vis irv2 --decoder fwd
+msvd_irv2_relback_s2 | --dataset MSVD --seed 2 --vis irv2 --rel_backward
+msvd_irv2_meanpool_s2 | --dataset MSVD --seed 2 --vis irv2 --fusion meanpool
+msvd_irv2_concat_s2 | --dataset MSVD --seed 2 --vis irv2 --fusion concat
+msvd_irv2_real_s2 | --dataset MSVD --seed 2 --vis irv2 --c2r real
+msvd_irv2_realimag_s2 | --dataset MSVD --seed 2 --vis irv2 --c2r realimag
+msvd_irv2_absphase_s2 | --dataset MSVD --seed 2 --vis irv2 --c2r absphase
+msvd_irv2_tri5_s2 | --dataset MSVD --seed 2 --vis irv2 --max_triples 5
+msvd_irv2_tri10_s2 | --dataset MSVD --seed 2 --vis irv2 --max_triples 10
+msvd_irv2_cxn3ind_s2 | --dataset MSVD --seed 2 --vis irv2 --rel cxn3ind
+# robustness of the trained IRv2 + graph model: beam width, corrupted triples, shuffled triple order
+msvd_irv2_fullx_s1 | --dataset MSVD --seed 1 --vis irv2 --extra_beams 1,5 --extra_noise 10,30,50,100 --extra_shuffle 3

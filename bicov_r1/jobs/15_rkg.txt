@@ -1,0 +1,11 @@
+# 14/12. Retrieved knowledge graph: corpus graph from the training captions, sub-graph retrieved by visual + frame-caption similarity.
+# Features first: python retrieval_kg.py embed --data D --dataset MSVD --kind rkgcx   (same for MSRVTT). Compare on the validation split.
+msvd_rkg_s1 | --dataset MSVD --seed 1 --rel rkgcx
+msvd_rkgboth_s1 | --dataset MSVD --seed 1 --rel rkgcx+cxn3
+msvd_cxn3_s1 | --dataset MSVD --seed 1 --rel cxn3
+msvd_rkg_s2 | --dataset MSVD --seed 2 --rel rkgcx
+msvd_rkgboth_s2 | --dataset MSVD --seed 2 --rel rkgcx+cxn3
+msvd_cxn3_s2 | --dataset MSVD --seed 2 --rel cxn3
+msvd_rkg_s3 | --dataset MSVD --seed 3 --rel rkgcx
+msvd_rkgboth_s3 | --dataset MSVD --seed 3 --rel rkgcx+cxn3
+msvd_cxn3_s3 | --dataset MSVD --seed 3 --rel cxn3
