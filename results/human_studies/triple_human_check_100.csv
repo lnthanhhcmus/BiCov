@@ -1,0 +1,101 @@
+gid,dataset,subject,relation,object,llm_judge,annotator1_caption,annotator1_error,annotator2_caption,annotator2_error,annotator1_video,annotator2_video
+9,MSVD,a man,is laying on,the ground,1,1,,1,,1,1
+17,MSVD,a man,throws,a frisbee,1,1,,1,,0,?
+22,MSVD,leaves,are on,the ground,1,1,,1,,1,1
+23,MSVD,two children,playing in,a yard,1,1,,1,,0,0
+26,MSVD,a guitar,in front of,a house,1,1,,1,,1,1
+27,MSVD,a man,on,a patio,1,1,,1,,1,1
+28,MSVD,a guitar,on,a patio,1,1,,1,,1,1
+32,MSVD,a black cat,drinking,water,1,1,,1,,1,1
+40,MSVD,man,holding,skeleton,1,1,,1,,1,1
+53,MSVD,group of elephants,walking on,dirt road,1,1,,1,,1,1
+54,MSVD,mother elephant,walking on,sand,1,1,,1,,1,1
+57,MSVD,group of elephants,walking down,dirt road,1,1,,1,,1,1
+68,MSVD,person,is cooking,sausages,1,1,,1,,1,1
+71,MSVD,person,pouring,sausages,1,1,,1,,0,0
+72,MSVD,sausages,into,pot,1,1,,1,,0,0
+76,MSVD,person,pouring,wine,1,1,,1,,1,1
+77,MSVD,wine,into,pot of sausages,1,1,,1,,1,1
+82,MSVD,deck,on top of,small house,1,1,,1,,1,1
+84,MSVD,person,standing on,deck,1,1,,1,,1,?
+88,MSVD,balcony,of,small house,1,1,,1,,1,1
+91,MSVD,young man,standing on,deck,1,1,,1,,1,?
+99,MSVD,a panda bear,is laying on,the ground,1,1,,1,,1,1
+105,MSVD,a panda bear,is rolling around on,its back,1,1,,1,,1,1
+111,MSVD,a panda bear,is rolling on its back in,a zoo enclosure,1,1,,1,,1,1
+118,MSVD,cheetah,is running on,green field,1,1,,1,,1,1
+129,MSVD,person,holding,box,1,1,,1,,1,1
+151,MSVD,man,in,the dark,1,1,,1,,0,1
+158,MSVD,woman,in,kitchen,1,1,,1,,1,1
+161,MSVD,piece of paper,on top of,wooden table,1,1,,1,,1,?
+177,MSVD,mushrooms,in,plastic container,1,1,,1,,1,1
+181,MSVD,container,filled with,mushrooms,1,1,,1,,1,1
+186,MSVD,person,pouring,water,1,1,,1,,1,1
+192,MSVD,plastic container,filled with,dates,1,1,,1,,0,0
+197,MSVD,person,putting lid on,blue container,1,1,,1,,1,1
+211,MSVD,person,cutting,meat,1,1,,1,,1,1
+214,MSVD,a person,is sprinkling flour on,a piece of meat,1,1,,1,,1,1
+220,MSVD,a person,is mixing,flour,1,1,,1,,1,1
+221,MSVD,a person,is mixing flour into,a bowl of meat,1,1,,1,,1,1
+224,MSVD,a person,is putting flour on,a piece of meat,1,1,,1,,1,1
+225,MSVD,a person,is using,a spoon,1,1,,1,,0,0
+228,MSVD,a person,is mixing flour with,a spatula,1,1,,1,,1,0
+238,MSVD,a man,in,a classroom,1,1,,1,,1,?
+239,MSVD,a trumpet,in,a classroom,1,1,,1,,1,?
+244,MSVD,a young girl,is jumping over,a car,1,1,,1,,1,0
+249,MSVD,a woman,is standing in front of,a house,1,1,,1,,1,1
+255,MSVD,a black horse,laying down in,a grassy field,1,1,,1,,1,1
+258,MSVD,a black horse,is running in,a grassy field,1,1,,1,,0,0
+266,MSVD,a brown otter,laying down in,the snow,1,1,,1,,1,1
+271,MSVD,a brown otter,is laying in,the snow,1,1,,1,,1,1
+280,MSVD,a person,cutting,a piece of meat,1,1,,1,,1,1
+289,MSRVTT,a group of rugby players,are playing on,a field,1,1,,1,,,
+293,MSRVTT,a rugby player,running on,a field,1,1,,1,,,
+294,MSRVTT,man,wearing,suit,1,1,,1,,,
+296,MSRVTT,man,speaking at,bbc event,1,1,,1,,,
+300,MSRVTT,man,on,tv screen,1,1,,1,,,
+307,MSRVTT,track,in,sand,1,1,,1,,,
+309,MSRVTT,young girl,running on,track,1,1,,1,,,
+314,MSRVTT,woman,jumping on,track,1,1,,1,,,
+316,MSRVTT,young girl,laying on,ground,1,1,,1,,,
+318,MSRVTT,girl,sitting on,ground,1,1,,1,,,
+321,MSRVTT,food,on,white plate,1,1,,1,,,
+330,MSRVTT,plate,has,fish,1,1,,1,,,
+333,MSRVTT,plate of food,with,fork,1,1,,0,H,,
+336,MSRVTT,man,has,mustache,1,1,,1,,,
+339,MSRVTT,cartoon character,in front of,cafe,1,1,,1,,,
+345,MSRVTT,woman,sitting at,table,1,1,,1,,,
+359,MSRVTT,woman,standing in front of,restaurant,1,1,,1,,,
+361,MSRVTT,table,with,piggy bank,1,1,,0,H,,
+369,MSRVTT,image,of,man,1,1,,1,,,
+386,MSRVTT,a man,wearing,a brown shirt,1,1,,1,,,
+387,MSRVTT,a man,talking on,the voice of philippines,1,1,,1,,,
+391,MSRVTT,a young boy,singing on,the voice of the philippines,1,1,,1,,,
+392,MSRVTT,a young boy,wearing,a pink jacket,1,1,,1,,,
+393,MSRVTT,a young boy,on,the voice of the philippines,1,0,R,1,,,
+399,MSRVTT,car,on,green hill,1,1,,1,,,
+400,MSRVTT,screenshot,of,minecraft game,1,1,,1,,,
+402,MSRVTT,game,with,green screen,1,0,E,1,,,
+405,MSRVTT,man,riding,bike,1,1,,1,,,
+408,MSRVTT,person riding bike,in front of,orange sky,1,1,,1,,,
+409,MSRVTT,man,in,hat,1,1,,1,,,
+416,MSRVTT,a house,under,a dark sky,1,1,,1,,,
+420,MSRVTT,the silhouette of a person,walking at,night,1,1,,1,,,
+422,MSRVTT,a path,in front of,a brick building,1,1,,1,,,
+425,MSRVTT,a man,is walking down,a dark path,1,1,,1,,,
+428,MSRVTT,a man,walking at,night,1,1,,1,,,
+435,MSRVTT,person,cutting,potato,1,1,,1,,,
+436,MSRVTT,potato,on,plate,1,1,,1,,,
+438,MSRVTT,person,slicing,banana,1,1,,1,,,
+441,MSRVTT,knife,used to cut,potato,1,1,,1,,,
+445,MSRVTT,person,cutting up,potato,1,1,,1,,,
+449,MSRVTT,horse,is,white,1,1,,1,,,
+452,MSRVTT,stage,in front of,forest,1,1,,1,,,
+458,MSRVTT,woman,standing on,stage,1,1,,1,,,
+466,MSRVTT,man,in,room,1,1,,1,,,
+473,MSRVTT,a man,wearing,a white shirt,1,1,,1,,,
+478,MSRVTT,a person,pouring,water,1,1,,1,,,
+484,MSRVTT,a car,color,red,1,1,,1,,,
+491,MSRVTT,ariana grande,performer of,don't get away,I,1,,1,,,
+492,MSRVTT,woman in a dress,sitting next to,man in a wig,1,1,,1,,,
+498,MSRVTT,assassin's creed,phrase,don't get in my way,I,1,,1,,,

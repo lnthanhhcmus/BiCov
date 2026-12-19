@@ -1,0 +1,95 @@
+{
+ "captions": {
+  "adequacy_all": {
+   "final": 4.0,
+   "without_graph": 3.985663082437276,
+   "difference": 0.014336917562723997,
+   "ci_low": -0.10035842293906813,
+   "ci_high": 0.1290322580645161
+  },
+  "adequacy_different": {
+   "final": 3.734848484848485,
+   "without_graph": 3.7045454545454546,
+   "difference": 0.030303030303030287,
+   "ci_low": -0.21969696969696964,
+   "ci_high": 0.2651515151515152
+  },
+  "adequacy_wilcoxon_p": 0.7666716190263501,
+  "fluency_all": {
+   "final": 4.831541218637993,
+   "without_graph": 4.806451612903226,
+   "difference": 0.02508960573476704,
+   "ci_low": -0.025089605734767033,
+   "ci_high": 0.08243727598566308
+  },
+  "fluency_different": {
+   "final": 4.765151515151516,
+   "without_graph": 4.712121212121212,
+   "difference": 0.053030303030303066,
+   "ci_low": -0.053030303030303046,
+   "ci_high": 0.1666666666666667
+  },
+  "fluency_wilcoxon_p": 0.3255177086334181,
+  "votes": {
+   "tie": 52,
+   "nokg": 36,
+   "cxn3": 44
+  },
+  "majority": {
+   "tie": 17,
+   "nokg": 10,
+   "cxn3": 15,
+   "none": 2
+  },
+  "sign_test_p": 0.42435622215270996,
+  "adequacy_alpha": 0.7087610572594556,
+  "adequacy_within_one": 0.9148418491484184,
+  "fluency_alpha": -0.03465127080874164,
+  "fluency_within_one": 0.9513381995133819,
+  "preference_fleiss_kappa": 0.40250696378830075
+ },
+ "triples": {
+  "MSVD": {
+   "n": 50,
+   "annotator1": 50,
+   "annotator2": 50,
+   "judge": 50,
+   "agree_1_2": 50,
+   "agree_1_judge": 50,
+   "agree_2_judge": 50
+  },
+  "MSVD_video": {
+   "annotator1": {
+    "1": 42,
+    "0": 8
+   },
+   "annotator2": {
+    "1": 36,
+    "?": 6,
+    "0": 8
+   },
+   "decided_by_both": 44,
+   "agree": 41,
+   "kappa": 0.7591240875912406,
+   "wrong_for_both": 6,
+   "wrong_for_at_least_one": 10
+  },
+  "MSRVTT": {
+   "n": 50,
+   "annotator1": 48,
+   "annotator2": 48,
+   "judge": 48,
+   "agree_1_2": 46,
+   "agree_1_judge": 46,
+   "agree_2_judge": 46
+  },
+  "pooled": {
+   "annotator1": 98,
+   "annotator2": 98,
+   "judge": 98,
+   "agree_1_2": 96,
+   "kappa_1_2": -0.02040816326530381,
+   "accepted_by_all_three": 94
+  }
+ }
+}
