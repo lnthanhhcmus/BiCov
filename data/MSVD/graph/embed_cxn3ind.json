@@ -1,0 +1,40 @@
+{
+ "kind": "cxn3ind",
+ "model": "complex-N3",
+ "dim": 100,
+ "reg": 0.003,
+ "lr": 0.1,
+ "epochs": 200,
+ "batch": 1000,
+ "mode": "inductive",
+ "seed": 1910,
+ "training_triples": 8440,
+ "entities": 2458,
+ "relations": 809,
+ "rows_kept": 20374,
+ "rows_dropped": 2888,
+ "link_prediction": {
+  "val": {
+   "mrr": 0.3076022267341614,
+   "hits@1": 0.2164948582649231,
+   "hits@3": 0.3453608453273773,
+   "hits@10": 0.4810996651649475,
+   "queries": 1746
+  },
+  "test": {
+   "mrr": 0.332815021276474,
+   "hits@1": 0.24233826994895935,
+   "hits@3": 0.3734392821788788,
+   "hits@10": 0.5056753754615784,
+   "queries": 1762
+  },
+  "train_sample": {
+   "mrr": 0.4314627945423126,
+   "hits@1": 0.0,
+   "hits@3": 0.6150000095367432,
+   "hits@10": 0.8405000567436218,
+   "queries": 2000
+  },
+  "best_epoch": 170
+ }
+}

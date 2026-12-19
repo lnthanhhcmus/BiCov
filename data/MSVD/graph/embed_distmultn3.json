@@ -1,0 +1,40 @@
+{
+ "kind": "distmultn3",
+ "model": "distmult-N3",
+ "dim": 50,
+ "reg": 0.003,
+ "lr": 0.1,
+ "epochs": 200,
+ "batch": 1000,
+ "mode": "transductive",
+ "seed": 1910,
+ "training_triples": 13114,
+ "entities": 3421,
+ "relations": 1068,
+ "rows_kept": 22814,
+ "rows_dropped": 448,
+ "link_prediction": {
+  "val": {
+   "mrr": 0.26663297414779663,
+   "hits@1": 0.1859474778175354,
+   "hits@3": 0.29240596294403076,
+   "hits@10": 0.4322214424610138,
+   "queries": 2818
+  },
+  "test": {
+   "mrr": 0.25530245900154114,
+   "hits@1": 0.168767511844635,
+   "hits@3": 0.28501400351524353,
+   "hits@10": 0.42226892709732056,
+   "queries": 2856
+  },
+  "train_sample": {
+   "mrr": 0.4018799960613251,
+   "hits@1": 0.0,
+   "hits@3": 0.5764999985694885,
+   "hits@10": 0.7970000505447388,
+   "queries": 2000
+  },
+  "best_epoch": 10
+ }
+}

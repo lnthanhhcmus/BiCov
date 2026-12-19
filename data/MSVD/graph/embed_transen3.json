@@ -1,0 +1,40 @@
+{
+ "kind": "transen3",
+ "model": "transe-N3",
+ "dim": 50,
+ "reg": 0.003,
+ "lr": 0.1,
+ "epochs": 200,
+ "batch": 1000,
+ "mode": "transductive",
+ "seed": 1910,
+ "training_triples": 13114,
+ "entities": 3421,
+ "relations": 1068,
+ "rows_kept": 22814,
+ "rows_dropped": 448,
+ "link_prediction": {
+  "val": {
+   "mrr": 0.32430219650268555,
+   "hits@1": 0.20156139135360718,
+   "hits@3": 0.38821861147880554,
+   "hits@10": 0.556423008441925,
+   "queries": 2818
+  },
+  "test": {
+   "mrr": 0.31180301308631897,
+   "hits@1": 0.1883753538131714,
+   "hits@3": 0.3771008551120758,
+   "hits@10": 0.5416666865348816,
+   "queries": 2856
+  },
+  "train_sample": {
+   "mrr": 0.40043652057647705,
+   "hits@1": 0.0,
+   "hits@3": 0.5764999985694885,
+   "hits@10": 0.8025000095367432,
+   "queries": 2000
+  },
+  "best_epoch": 30
+ }
+}
