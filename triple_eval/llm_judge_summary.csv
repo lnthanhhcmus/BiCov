@@ -1,0 +1,8 @@
+,MSVD,MSRVTT,all
+triples,280,219,499
+videos,20,15,35
+stated_or_entailed,"280 = 100.0% [98.7, 100.0]","205 = 93.6% [89.5, 96.5]","485 = 97.2% [95.3, 98.5]"
+relation_inferred_from_title_like_caption,"0 = 0.0% [0.0, 1.3]","14 = 6.4% [3.5, 10.5]","14 = 2.8% [1.5, 4.7]"
+unsupported_E_R_H,"0 = 0.0% [0.0, 1.3]","0 = 0.0% [0.0, 1.7]","0 = 0.0% [0.0, 0.7]"
+malformed_but_faithful,6 = 2.1%,2 = 0.9%,8 = 1.6%
+videos_with_inferred_relation,0,4,4

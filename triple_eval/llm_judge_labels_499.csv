@@ -1,0 +1,500 @@
+gid,dataset,video,k,subject,relation,object,subj_verbatim,obj_verbatim,both_same_caption,rel_verbatim_same_caption,dup_exact,dup_pair,judge,malformed
+1,MSVD,fr9H1WLcF1A_326_336,1,a man,is riding,a horse,True,True,True,True,False,False,1,False
+2,MSVD,fr9H1WLcF1A_326_336,2,a man,is riding in,a yard,True,True,True,False,False,False,1,False
+3,MSVD,fr9H1WLcF1A_326_336,3,a group of children,playing in,a yard,True,True,True,True,False,False,1,False
+4,MSVD,fr9H1WLcF1A_326_336,4,a group of children,with,a sailor hat,True,True,True,True,False,False,1,False
+5,MSVD,fr9H1WLcF1A_326_336,5,a group of people,playing,baseball,True,True,True,True,False,False,1,False
+6,MSVD,fr9H1WLcF1A_326_336,6,a group of people,playing in,a yard,True,True,True,True,False,False,1,False
+7,MSVD,fr9H1WLcF1A_326_336,7,a group of people,playing in,a park,True,True,True,True,False,False,1,False
+8,MSVD,fr9H1WLcF1A_326_336,8,a group of people,playing in,the dirt,True,True,True,True,False,False,1,False
+9,MSVD,fr9H1WLcF1A_326_336,9,a man,is laying on,the ground,True,True,True,True,False,False,1,False
+10,MSVD,fr9H1WLcF1A_326_336,10,a man,laying in,a park,True,True,True,False,False,False,1,False
+11,MSVD,fr9H1WLcF1A_326_336,11,a man,laying in front of,a fence,True,True,True,False,False,False,1,False
+12,MSVD,fr9H1WLcF1A_326_336,12,a man and a boy,are playing in,the yard,True,True,True,True,False,False,1,False
+13,MSVD,fr9H1WLcF1A_326_336,13,a man,with,a chainsaw,True,True,True,True,False,False,1,False
+14,MSVD,fr9H1WLcF1A_326_336,14,a man,in front of,a house,True,True,True,True,False,False,1,False
+15,MSVD,fr9H1WLcF1A_326_336,15,a group of kids,playing in,the yard,True,True,True,True,False,False,1,False
+16,MSVD,fr9H1WLcF1A_326_336,16,a group of kids,playing in,the street,True,True,True,True,False,False,1,False
+17,MSVD,fr9H1WLcF1A_326_336,17,a man,throws,a frisbee,True,True,True,True,False,False,1,False
+18,MSVD,fr9H1WLcF1A_326_336,18,a man,throws frisbee in front of,a house,True,True,True,False,False,True,1,False
+19,MSVD,fr9H1WLcF1A_326_336,19,a man,is playing with,a dog,True,True,True,True,False,False,1,False
+20,MSVD,fr9H1WLcF1A_326_336,20,a man,playing with dog in,a yard,True,True,True,False,False,True,1,False
+21,MSVD,fr9H1WLcF1A_326_336,21,a man,is playing with,his dog,True,True,True,True,False,False,1,False
+22,MSVD,fr9H1WLcF1A_326_336,22,leaves,are on,the ground,True,True,True,False,False,False,1,False
+23,MSVD,fr9H1WLcF1A_326_336,23,two children,playing in,a yard,True,True,True,True,False,False,1,False
+24,MSVD,g36ho6UrBz0_5_20,1,a man,playing,a guitar,True,True,True,True,False,False,1,False
+25,MSVD,g36ho6UrBz0_5_20,2,a man,in front of,a house,True,True,True,True,False,False,1,False
+26,MSVD,g36ho6UrBz0_5_20,3,a guitar,in front of,a house,True,True,True,True,False,False,1,False
+27,MSVD,g36ho6UrBz0_5_20,4,a man,on,a patio,True,True,True,True,False,False,1,False
+28,MSVD,g36ho6UrBz0_5_20,5,a guitar,on,a patio,True,True,True,True,False,False,1,False
+29,MSVD,g36ho6UrBz0_5_20,6,a man,in,a suit,True,True,True,True,False,False,1,False
+30,MSVD,g36ho6UrBz0_5_20,7,a man,playing outside,a guitar,True,True,True,False,False,True,1,True
+31,MSVD,g36ho6UrBz0_5_20,8,a man,playing,outside,True,True,True,True,False,False,1,True
+32,MSVD,gMqKUPeTAkg_17_30,1,a black cat,drinking,water,True,True,True,True,False,False,1,False
+33,MSVD,gMqKUPeTAkg_17_30,2,a black cat,drinking from,a sink,True,True,True,True,False,False,1,False
+34,MSVD,gMqKUPeTAkg_17_30,3,a black cat,drinking water from,a sink,True,True,True,True,False,True,1,False
+35,MSVD,gMqKUPeTAkg_17_30,4,a black cat,drinking from,a faucet,True,True,True,False,False,False,1,False
+36,MSVD,gMqKUPeTAkg_17_30,5,a black cat,drinking water from,a faucet,True,True,True,True,False,True,1,False
+37,MSVD,gMqKUPeTAkg_17_30,6,water,from,a sink,True,True,True,True,False,False,1,False
+38,MSVD,gMqKUPeTAkg_17_30,7,water,from,a faucet,True,True,True,True,False,False,1,False
+39,MSVD,ggic669elLM_200_215,1,man,in,suit,True,True,True,True,False,False,1,False
+40,MSVD,ggic669elLM_200_215,2,man,holding,skeleton,True,True,True,True,False,False,1,False
+41,MSVD,ggic669elLM_200_215,3,man,on,stage,True,True,True,True,False,False,1,False
+42,MSVD,ggic669elLM_200_215,4,man,standing next to,skeleton,True,True,True,True,False,True,1,False
+43,MSVD,ggic669elLM_200_215,5,man,standing on,stage,True,True,True,True,False,True,1,False
+44,MSVD,ggic669elLM_200_215,6,man,with,skeleton,True,True,True,True,False,True,1,False
+45,MSVD,ggic669elLM_200_215,7,man,has,hand,True,True,True,False,False,False,1,False
+46,MSVD,ggic669elLM_200_215,8,skeleton,in,hand,True,True,True,True,False,False,1,False
+47,MSVD,ggic669elLM_200_215,9,skeleton,on,stage,True,True,True,True,False,False,1,False
+48,MSVD,ggic669elLM_200_215,10,man in suit,holding,skeleton,False,True,False,False,False,False,1,False
+49,MSVD,ggic669elLM_200_215,11,man in suit,standing next to,skeleton,False,True,False,False,False,True,1,False
+50,MSVD,ggic669elLM_200_215,12,man in suit,on,stage,False,True,False,False,False,False,1,False
+51,MSVD,gtIz1u8g1F0_3_13,1,two elephants,walking on,sand,True,True,True,True,False,False,1,False
+52,MSVD,gtIz1u8g1F0_3_13,2,two elephants,walking near,body of water,True,True,True,False,False,False,1,False
+53,MSVD,gtIz1u8g1F0_3_13,3,group of elephants,walking on,dirt road,True,True,True,True,False,False,1,False
+54,MSVD,gtIz1u8g1F0_3_13,4,mother elephant,walking on,sand,True,True,False,False,False,False,1,False
+55,MSVD,gtIz1u8g1F0_3_13,5,baby elephant,walking on,sand,True,True,True,True,False,False,1,False
+56,MSVD,gtIz1u8g1F0_3_13,6,group of elephants,walking on,sand,True,True,True,True,False,False,1,False
+57,MSVD,gtIz1u8g1F0_3_13,7,group of elephants,walking down,dirt road,True,True,True,True,False,True,1,False
+58,MSVD,gtIz1u8g1F0_3_13,8,two elephants,walking next to,river,True,True,True,False,False,False,1,False
+59,MSVD,gtIz1u8g1F0_3_13,9,group of elephants,walking in,sand,True,True,True,True,False,True,1,False
+60,MSVD,gtIz1u8g1F0_3_13,10,group of elephants,walking across,dirt road,True,True,True,True,False,True,1,False
+61,MSVD,gtIz1u8g1F0_3_13,11,two elephants,walking down,dirt road,True,True,True,True,False,False,1,False
+62,MSVD,gtIz1u8g1F0_3_13,12,mother elephant,walking on,dirt road,True,True,True,True,False,False,1,False
+63,MSVD,gtIz1u8g1F0_3_13,13,baby elephant,walking on,dirt road,True,True,True,True,False,False,1,False
+64,MSVD,gtIz1u8g1F0_3_13,14,large elephant,walking down,dirt road,True,True,True,True,False,False,1,False
+65,MSVD,gtIz1u8g1F0_3_13,15,mother elephant,walking with,her calf,True,True,True,False,False,False,1,False
+66,MSVD,gtIz1u8g1F0_3_13,16,calf,walking on,dirt road,True,True,True,True,False,False,1,False
+67,MSVD,gtIz1u8g1F0_3_13,17,elephant,walking down,dirt road,True,True,True,True,False,False,1,False
+68,MSVD,hJFBXHtxKIc_204_209,1,person,is cooking,sausages,True,True,True,True,False,False,1,False
+69,MSVD,hJFBXHtxKIc_204_209,2,sausages,in,pot,True,True,True,True,False,False,1,False
+70,MSVD,hJFBXHtxKIc_204_209,3,pot,on,stove,True,True,True,True,False,False,1,False
+71,MSVD,hJFBXHtxKIc_204_209,4,person,pouring,sausages,True,True,True,True,False,True,1,False
+72,MSVD,hJFBXHtxKIc_204_209,5,sausages,into,pot,True,True,True,True,False,True,1,False
+73,MSVD,hJFBXHtxKIc_204_209,6,person,pouring,sauce,True,True,True,True,False,False,1,False
+74,MSVD,hJFBXHtxKIc_204_209,7,sauce,into,pot of sausages,True,True,True,True,False,False,1,False
+75,MSVD,hJFBXHtxKIc_204_209,8,sauce,into,pot,True,True,True,True,False,False,1,False
+76,MSVD,hJFBXHtxKIc_204_209,9,person,pouring,wine,True,True,True,True,False,False,1,False
+77,MSVD,hJFBXHtxKIc_204_209,10,wine,into,pot of sausages,True,True,True,True,False,False,1,False
+78,MSVD,hJFBXHtxKIc_204_209,11,wine,into,pot,True,True,True,True,False,False,1,False
+79,MSVD,hJFBXHtxKIc_204_209,12,person,pouring,bottle of wine,True,True,True,True,False,False,1,False
+80,MSVD,hJFBXHtxKIc_204_209,13,bottle of wine,into,pot of sausages,True,True,True,True,False,False,1,False
+81,MSVD,hJFBXHtxKIc_204_209,14,pot,contains,sausages,True,True,True,False,False,False,1,False
+82,MSVD,hWhKdXcqYeU_3_12,1,deck,on top of,small house,True,True,True,True,False,False,1,False
+83,MSVD,hWhKdXcqYeU_3_12,2,small house,with,window,True,True,True,True,False,False,1,False
+84,MSVD,hWhKdXcqYeU_3_12,3,person,standing on,deck,True,True,True,True,False,False,1,False
+85,MSVD,hWhKdXcqYeU_3_12,4,deck,of,small house,True,True,True,True,False,True,1,False
+86,MSVD,hWhKdXcqYeU_3_12,5,man,standing on,deck,True,True,True,True,False,False,1,False
+87,MSVD,hWhKdXcqYeU_3_12,6,man,standing on,balcony,True,True,True,True,False,False,1,False
+88,MSVD,hWhKdXcqYeU_3_12,7,balcony,of,small house,True,True,True,True,False,False,1,False
+89,MSVD,hWhKdXcqYeU_3_12,8,boy,standing on,deck,True,True,True,True,False,False,1,False
+90,MSVD,hWhKdXcqYeU_3_12,9,young boy,standing on,deck,True,True,True,True,False,False,1,False
+91,MSVD,hWhKdXcqYeU_3_12,10,young man,standing on,deck,True,True,True,True,False,False,1,False
+92,MSVD,hWhKdXcqYeU_3_12,11,deck,of,tree house,True,True,True,True,False,False,1,False
+93,MSVD,hWhKdXcqYeU_3_12,12,deck,of,house,True,True,True,True,False,False,1,False
+94,MSVD,hWhKdXcqYeU_3_12,13,deck,in front of,house,True,True,True,True,False,True,1,False
+95,MSVD,hWhKdXcqYeU_3_12,14,young boy,in,green shirt,True,True,True,True,False,False,1,False
+96,MSVD,hWhKdXcqYeU_3_12,15,boy,in,green shirt,True,True,True,True,False,False,1,False
+97,MSVD,hWhKdXcqYeU_3_12,16,boy,standing on top of,deck,True,True,True,True,False,True,1,False
+98,MSVD,hWhKdXcqYeU_3_12,17,man,in,green shirt,True,True,True,True,False,False,1,False
+99,MSVD,hksxtbcS780_7_14,1,a panda bear,is laying on,the ground,True,True,True,True,False,False,1,False
+100,MSVD,hksxtbcS780_7_14,2,the ground,next to,a door,True,True,True,True,False,False,1,False
+101,MSVD,hksxtbcS780_7_14,3,two panda bears,are laying on,the ground,True,True,True,False,False,False,1,False
+102,MSVD,hksxtbcS780_7_14,4,two panda bears,are next to,each other,True,True,True,False,False,False,1,False
+103,MSVD,hksxtbcS780_7_14,5,two panda bears,are rolling around in,their zoo enclosure,True,True,True,True,False,False,1,False
+104,MSVD,hksxtbcS780_7_14,6,two panda bears,are laying on top of,each other,True,True,True,False,False,True,1,False
+105,MSVD,hksxtbcS780_7_14,7,a panda bear,is rolling around on,its back,True,True,True,True,False,False,1,False
+106,MSVD,hksxtbcS780_7_14,8,a panda bear,is laying on,its back,True,True,True,True,False,True,1,False
+107,MSVD,hksxtbcS780_7_14,9,a panda bear,is in,the zoo,True,True,True,False,False,False,1,False
+108,MSVD,hksxtbcS780_7_14,10,a panda bear,is rolling on,its back,True,True,True,True,False,True,1,False
+109,MSVD,hksxtbcS780_7_14,11,a panda bear,is in,a zoo,True,True,True,False,True,True,1,False
+110,MSVD,hksxtbcS780_7_14,12,a panda bear,is laying down on,its back,True,True,True,True,False,True,1,False
+111,MSVD,hksxtbcS780_7_14,13,a panda bear,is rolling on its back in,a zoo enclosure,True,True,True,False,False,False,1,False
+112,MSVD,iarsmqA3dck_19_25,1,cheetah,is running through,green field,True,True,True,False,False,False,1,False
+113,MSVD,iarsmqA3dck_19_25,2,cheetah,is running across,grassy field,True,True,True,False,False,False,1,False
+114,MSVD,iarsmqA3dck_19_25,3,image,depicts,cheetah running through a field,True,True,True,False,False,False,1,True
+115,MSVD,iarsmqA3dck_19_25,4,image,is,blurry,True,True,True,False,False,False,1,False
+116,MSVD,iarsmqA3dck_19_25,5,cheetah,is running through,grass,True,True,True,False,False,False,1,False
+117,MSVD,iarsmqA3dck_19_25,6,cheetah,is running across,green field,True,True,True,False,False,True,1,False
+118,MSVD,iarsmqA3dck_19_25,7,cheetah,is running on,green field,True,True,True,False,False,True,1,False
+119,MSVD,iarsmqA3dck_19_25,8,cheetah,is running in,field,True,True,True,False,False,False,1,False
+120,MSVD,iarsmqA3dck_19_25,9,field,is,green,True,True,True,False,False,False,1,False
+121,MSVD,iarsmqA3dck_19_25,10,field,is,grassy,True,True,True,False,False,False,1,False
+122,MSVD,iarsmqA3dck_19_25,11,cheetah,is running through,field,True,True,True,False,False,True,1,False
+123,MSVD,jfrrO5K_vKM_55_65,1,man,holding,cardboard box,True,True,True,True,False,False,1,False
+124,MSVD,jfrrO5K_vKM_55_65,2,cardboard box,in front of,couch,True,True,True,True,False,False,1,False
+125,MSVD,jfrrO5K_vKM_55_65,3,person,holding,cardboard box,True,True,True,True,False,False,1,False
+126,MSVD,jfrrO5K_vKM_55_65,4,cardboard box,on top of,table,True,True,True,True,False,False,1,False
+127,MSVD,jfrrO5K_vKM_55_65,5,person,is opening,box,True,True,True,True,False,False,1,False
+128,MSVD,jfrrO5K_vKM_55_65,6,box,has inside of it,box,True,True,True,False,False,False,1,False
+129,MSVD,jfrrO5K_vKM_55_65,7,person,holding,box,True,True,True,True,False,True,1,False
+130,MSVD,jfrrO5K_vKM_55_65,8,box,with,gun,True,True,True,True,False,False,1,False
+131,MSVD,jfrrO5K_vKM_55_65,9,gun,in,box,True,True,True,True,False,False,1,False
+132,MSVD,jfrrO5K_vKM_55_65,10,green box,inside,cardboard box,True,True,True,True,False,False,1,False
+133,MSVD,jfrrO5K_vKM_55_65,11,person,holding,gun,True,True,True,True,False,False,1,False
+134,MSVD,jfrrO5K_vKM_55_65,12,gun,in,cardboard box,True,True,True,True,False,False,1,False
+135,MSVD,jfrrO5K_vKM_55_65,13,person,holding,ak - 47,True,True,True,True,False,False,1,False
+136,MSVD,jfrrO5K_vKM_55_65,14,ak - 47,in,cardboard box,True,True,True,True,False,False,1,False
+137,MSVD,kKGehSw5ht8_39_45,1,hand,reaching up to,pyramid,True,True,True,True,False,False,1,False
+138,MSVD,kKGehSw5ht8_39_45,2,image,depicts,hand reaching up to a pyramid,True,True,True,False,False,False,1,True
+139,MSVD,kKGehSw5ht8_39_45,3,hand,reaching out to,pyramid,True,True,True,True,False,True,1,False
+140,MSVD,kKGehSw5ht8_39_45,4,image,depicts,hand reaching out to a pyramid,True,True,True,False,False,False,1,True
+141,MSVD,kKGehSw5ht8_39_45,5,man,has,hand,True,True,True,False,False,False,1,False
+142,MSVD,kKGehSw5ht8_39_45,6,hand,in front of,man,True,True,True,True,False,False,1,False
+143,MSVD,kKGehSw5ht8_39_45,7,man,has,long hair,True,True,True,False,False,False,1,False
+144,MSVD,kKGehSw5ht8_39_45,8,man with long hair,holding out,hand,True,True,True,False,False,False,1,False
+145,MSVD,kKGehSw5ht8_39_45,9,man with long hair,holding up,hand,True,True,True,True,False,True,1,False
+146,MSVD,kKGehSw5ht8_39_45,10,screen,is,black,True,True,True,False,False,False,1,False
+147,MSVD,kKGehSw5ht8_39_45,11,logo,is,white,True,True,True,False,False,False,1,False
+148,MSVD,kKGehSw5ht8_39_45,12,black screen,has,white logo,True,True,True,False,False,False,1,False
+149,MSVD,kKGehSw5ht8_39_45,13,background,is,black,True,True,True,False,False,False,1,False
+150,MSVD,kKGehSw5ht8_39_45,14,black background,has image of,person,True,True,True,False,False,False,1,False
+151,MSVD,kKGehSw5ht8_39_45,15,man,in,the dark,True,True,True,True,False,False,1,False
+152,MSVD,kKGehSw5ht8_39_45,16,image,depicts,man in the dark,True,True,True,False,False,False,1,True
+153,MSVD,kWLNZzuo3do_24_31,1,person,using,knife,True,True,True,True,False,False,1,False
+154,MSVD,kWLNZzuo3do_24_31,2,person,cutting,greens,True,True,True,True,False,False,1,False
+155,MSVD,kWLNZzuo3do_24_31,3,greens,on,cutting board,True,True,True,True,False,False,1,False
+156,MSVD,kWLNZzuo3do_24_31,4,person,chopping,greens,True,True,True,True,False,True,1,False
+157,MSVD,kWLNZzuo3do_24_31,5,woman,preparing,food,True,True,True,True,False,False,1,False
+158,MSVD,kWLNZzuo3do_24_31,6,woman,in,kitchen,True,True,True,True,False,False,1,False
+159,MSVD,kWLNZzuo3do_24_31,7,woman,with,poodle,True,True,True,True,False,False,1,False
+160,MSVD,kWLNZzuo3do_24_31,8,person,holding,piece of paper,True,True,True,True,False,False,1,False
+161,MSVD,kWLNZzuo3do_24_31,9,piece of paper,on top of,wooden table,True,True,True,True,False,False,1,False
+162,MSVD,kWLNZzuo3do_24_31,10,piece of paper,on top of,cutting board,True,True,True,True,False,False,1,False
+163,MSVD,kWLNZzuo3do_24_31,11,person,slicing,piece of cheese,True,True,True,True,False,False,1,False
+164,MSVD,kWLNZzuo3do_24_31,12,person,slicing,onion,True,True,True,True,False,False,1,False
+165,MSVD,kWLNZzuo3do_24_31,13,person,cutting,piece of bread,True,True,True,True,False,False,1,False
+166,MSVD,kWLNZzuo3do_24_31,14,person,using,pink roller,True,True,True,True,False,False,1,False
+167,MSVD,kWLNZzuo3do_24_31,15,pink roller,on,wooden table,True,True,True,True,False,False,1,False
+168,MSVD,kWLNZzuo3do_24_31,16,person,cutting,piece of cheese,True,True,True,False,False,True,1,False
+169,MSVD,kWLNZzuo3do_24_31,17,knife,used to cut,greens,True,True,True,False,False,False,1,False
+170,MSVD,kWLNZzuo3do_24_31,18,knife,used to slice,piece of cheese,True,True,True,False,False,False,1,False
+171,MSVD,kWLNZzuo3do_24_31,19,knife,used to slice,onion,True,True,True,False,False,False,1,False
+172,MSVD,kWLNZzuo3do_24_31,20,knife,used to cut,piece of bread,True,True,True,False,False,False,1,False
+173,MSVD,kWLNZzuo3do_24_31,21,food,in,kitchen,True,True,True,True,False,False,1,False
+174,MSVD,kWLNZzuo3do_24_31,22,poodle,in,kitchen,True,True,True,True,False,False,1,False
+175,MSVD,kWLNZzuo3do_56_62,1,person,holding,container of mushrooms,True,True,True,True,False,False,1,False
+176,MSVD,kWLNZzuo3do_56_62,2,container of mushrooms,on,cutting board,True,True,True,True,False,False,1,False
+177,MSVD,kWLNZzuo3do_56_62,3,mushrooms,in,plastic container,True,True,True,True,False,False,1,False
+178,MSVD,kWLNZzuo3do_56_62,4,plastic container,on,cutting board,True,True,True,True,False,False,1,False
+179,MSVD,kWLNZzuo3do_56_62,5,plastic container,filled with,mushrooms,True,True,True,True,False,False,1,False
+180,MSVD,kWLNZzuo3do_56_62,6,plastic container,on,wooden table,True,True,True,True,False,False,1,False
+181,MSVD,kWLNZzuo3do_56_62,7,container,filled with,mushrooms,True,True,True,True,False,False,1,False
+182,MSVD,kWLNZzuo3do_56_62,8,container,on,cutting board,True,True,True,True,False,False,1,False
+183,MSVD,kWLNZzuo3do_56_62,9,container,filled with,chocolate covered mushrooms,True,True,True,True,False,False,1,False
+184,MSVD,kWLNZzuo3do_56_62,10,container,on,table,True,True,True,True,False,False,1,False
+185,MSVD,kWLNZzuo3do_56_62,11,container,filled with,roasted mushrooms,True,True,True,True,False,False,1,False
+186,MSVD,kWLNZzuo3do_56_62,12,person,pouring,water,True,True,True,True,False,False,1,False
+187,MSVD,kWLNZzuo3do_56_62,13,water,into,container of mushrooms,True,True,True,True,False,False,1,False
+188,MSVD,kWLNZzuo3do_56_62,14,person,pouring,liquid,True,True,True,True,False,False,1,False
+189,MSVD,kWLNZzuo3do_56_62,15,liquid,into,plastic container,True,True,True,True,False,False,1,False
+190,MSVD,kWLNZzuo3do_56_62,16,bowl of dates,on,cutting board,True,True,True,True,False,False,1,False
+191,MSVD,kWLNZzuo3do_56_62,17,bowl of milk,on,cutting board,True,True,True,True,False,False,1,False
+192,MSVD,kWLNZzuo3do_56_62,18,plastic container,filled with,dates,True,True,True,True,False,False,1,False
+193,MSVD,kWLNZzuo3do_56_62,19,plastic container,next to,bowl of milk,True,True,True,True,False,False,1,False
+194,MSVD,kWLNZzuo3do_56_62,20,person,putting,bowl,True,True,True,True,False,False,1,False
+195,MSVD,kWLNZzuo3do_56_62,21,bowl,into,plastic container,True,True,True,True,False,False,1,False
+196,MSVD,kWLNZzuo3do_56_62,22,person,putting lid on,bowl,True,True,True,False,False,True,1,False
+197,MSVD,kWLNZzuo3do_56_62,23,person,putting lid on,blue container,True,True,True,False,False,False,1,False
+198,MSVD,kWLNZzuo3do_56_62,24,person,putting,blue liquid,True,True,True,True,False,False,1,False
+199,MSVD,kWLNZzuo3do_56_62,25,blue liquid,into,container,True,True,True,True,False,False,1,False
+200,MSVD,kWLNZzuo3do_56_62,26,person's hands,touching,blue plastic container,True,True,True,True,False,False,1,False
+201,MSVD,kWLNZzuo3do_56_62,27,person,holding,blue plastic container,True,True,True,True,False,False,1,False
+202,MSVD,kWLNZzuo3do_56_62,28,blue plastic container,on top of,plate,True,True,True,True,False,False,1,False
+203,MSVD,kWLNZzuo3do_56_62,29,cup,next to,plate,True,True,True,True,False,False,1,False
+204,MSVD,kWLNZzuo3do_56_62,30,woman,standing in,kitchen,True,True,True,True,False,False,1,False
+205,MSVD,klFyrnrUSck_25_36,1,woman,chopping,vegetables,True,True,True,True,False,False,1,False
+206,MSVD,klFyrnrUSck_25_36,2,woman,in,kitchen,True,True,True,True,False,False,1,False
+207,MSVD,klFyrnrUSck_25_36,3,woman,with,poodle,True,True,True,True,False,False,1,False
+208,MSVD,klFyrnrUSck_25_36,4,vegetables,in,kitchen,True,True,True,True,False,False,1,False
+209,MSVD,klFyrnrUSck_25_36,5,woman,cutting up,poodle,True,True,True,True,False,True,1,False
+210,MSVD,klFyrnrUSck_25_36,6,person,cutting,piece of meat,True,True,True,True,False,False,1,False
+211,MSVD,klFyrnrUSck_25_36,7,person,cutting,meat,True,True,True,True,False,False,1,False
+212,MSVD,klFyrnrUSck_25_36,8,person,cutting with,knife,True,True,True,False,False,False,1,False
+213,MSVD,klFyrnrUSck_63_73,1,a person,is sprinkling,flour,True,True,True,True,False,False,1,False
+214,MSVD,klFyrnrUSck_63_73,2,a person,is sprinkling flour on,a piece of meat,True,True,True,True,False,False,1,False
+215,MSVD,klFyrnrUSck_63_73,3,a person,is slicing,a piece of meat,True,True,True,False,False,True,1,False
+216,MSVD,klFyrnrUSck_63_73,4,a person,is using,a knife,True,True,True,False,False,False,1,False
+217,MSVD,klFyrnrUSck_63_73,5,a person,is slicing meat on,a cutting board,True,True,True,False,False,False,1,False
+218,MSVD,klFyrnrUSck_63_73,6,a piece of meat,is on,a cutting board,True,True,True,False,False,False,1,False
+219,MSVD,klFyrnrUSck_63_73,7,flour,is on top of,a piece of meat,True,True,True,False,False,False,1,False
+220,MSVD,klFyrnrUSck_63_73,8,a person,is mixing,flour,True,True,True,True,False,True,1,False
+221,MSVD,klFyrnrUSck_63_73,9,a person,is mixing flour into,a bowl of meat,True,True,True,True,False,False,1,False
+222,MSVD,klFyrnrUSck_63_73,10,a bowl,is on,a cutting board,True,True,True,False,False,False,1,False
+223,MSVD,klFyrnrUSck_63_73,11,a person,is putting,flour,True,True,True,True,False,True,1,False
+224,MSVD,klFyrnrUSck_63_73,12,a person,is putting flour on,a piece of meat,True,True,True,True,False,True,1,False
+225,MSVD,klFyrnrUSck_63_73,13,a person,is using,a spoon,True,True,True,False,False,False,1,False
+226,MSVD,klFyrnrUSck_63_73,14,a person,is mixing flour with,a spoon,True,True,True,False,False,True,1,False
+227,MSVD,klFyrnrUSck_63_73,15,a person,is using,a spatula,True,True,True,False,False,False,1,False
+228,MSVD,klFyrnrUSck_63_73,16,a person,is mixing flour with,a spatula,True,True,True,False,False,True,1,False
+229,MSVD,klFyrnrUSck_63_73,17,a person,is making,a pie,True,True,True,False,False,False,1,False
+230,MSVD,klFyrnrUSck_63_73,18,a person,is using a spatula to make,a pie,True,True,True,False,False,True,1,False
+231,MSVD,klFyrnrUSck_63_73,19,a person,is sprinkling flour on,a bowl,True,True,True,True,False,False,1,False
+232,MSVD,klFyrnrUSck_63_73,20,flour,is on top of,a bowl,True,True,True,False,False,False,1,False
+233,MSVD,lR8RrUBhCQg_5_15,1,a man,playing,a trumpet,True,True,True,True,False,False,1,False
+234,MSVD,lR8RrUBhCQg_5_15,2,a man,in,a music room,True,True,True,True,False,False,1,False
+235,MSVD,lR8RrUBhCQg_5_15,3,a trumpet,in,a music room,True,True,True,True,False,False,1,False
+236,MSVD,lR8RrUBhCQg_5_15,4,a man,in,a room,True,True,True,True,False,False,1,False
+237,MSVD,lR8RrUBhCQg_5_15,5,a trumpet,in,a room,True,True,True,True,False,False,1,False
+238,MSVD,lR8RrUBhCQg_5_15,6,a man,in,a classroom,True,True,True,True,False,False,1,False
+239,MSVD,lR8RrUBhCQg_5_15,7,a trumpet,in,a classroom,True,True,True,True,False,False,1,False
+240,MSVD,lsanQj2yacs_80_85,1,a girl,is standing in front of,a parked car,True,True,True,True,False,False,1,False
+241,MSVD,lsanQj2yacs_80_85,2,a little girl,is standing in front of,a parked car,True,True,True,True,False,False,1,False
+242,MSVD,lsanQj2yacs_80_85,3,a little girl,is standing next to,a car,True,True,True,True,False,False,1,False
+243,MSVD,lsanQj2yacs_80_85,4,a car,is in,the yard,True,True,True,False,False,False,1,False
+244,MSVD,lsanQj2yacs_80_85,5,a young girl,is jumping over,a car,True,True,True,True,False,False,1,False
+245,MSVD,lsanQj2yacs_80_85,6,a car,is in front of,a house,True,True,True,False,False,False,1,False
+246,MSVD,lsanQj2yacs_80_85,7,a woman,jumps onto,the roof of a car,True,True,True,True,False,False,1,False
+247,MSVD,lsanQj2yacs_80_85,8,a girl,is standing on top of,a car,True,True,True,False,False,False,1,False
+248,MSVD,lsanQj2yacs_80_85,9,a woman,is standing on top of,a car,True,True,True,True,False,False,1,False
+249,MSVD,lsanQj2yacs_80_85,10,a woman,is standing in front of,a house,True,True,True,False,False,False,1,False
+250,MSVD,lsanQj2yacs_80_85,11,a girl,is in,a yard,True,True,True,False,False,False,1,False
+251,MSVD,lsanQj2yacs_80_85,12,a little girl,is standing on,a wooden stairway,True,True,True,True,False,False,1,False
+252,MSVD,lsanQj2yacs_80_85,13,a little girl,is standing on,the stairs,True,True,True,False,False,False,1,False
+253,MSVD,lsanQj2yacs_80_85,14,the stairs,are in,a house,True,True,True,False,False,False,1,False
+254,MSVD,lvFYUmDSOvU_34_38,1,a black horse,is laying down in,the grass,True,True,True,True,False,False,1,False
+255,MSVD,lvFYUmDSOvU_34_38,2,a black horse,laying down in,a grassy field,True,True,True,True,False,False,1,False
+256,MSVD,lvFYUmDSOvU_34_38,3,a black horse,is laying down in,a field,True,True,True,True,False,False,1,False
+257,MSVD,lvFYUmDSOvU_34_38,4,a black horse,is laying down in,a grassy field,True,True,True,True,False,True,1,False
+258,MSVD,lvFYUmDSOvU_34_38,5,a black horse,is running in,a grassy field,True,True,True,True,False,True,1,False
+259,MSVD,lvFYUmDSOvU_34_38,6,a black horse,is standing in,a grassy field,True,True,True,True,False,True,1,False
+260,MSVD,lvFYUmDSOvU_34_38,7,horses,grazing in,a field,True,True,True,True,False,False,1,False
+261,MSVD,lvFYUmDSOvU_34_38,8,horses,under,a rainbow,True,True,True,True,False,False,1,False
+262,MSVD,lvFYUmDSOvU_34_38,9,a field,under,a rainbow,True,True,True,True,False,False,1,False
+263,MSVD,mF6ijhSrbBQ_32_40,1,a brown otter,walking in,the snow,True,True,True,True,False,False,1,False
+264,MSVD,mF6ijhSrbBQ_32_40,2,a brown otter,is standing in,the snow,True,True,True,True,False,True,1,False
+265,MSVD,mF6ijhSrbBQ_32_40,3,a brown otter,is walking across,the snow,True,True,True,True,False,True,1,False
+266,MSVD,mF6ijhSrbBQ_32_40,4,a brown otter,laying down in,the snow,True,True,True,True,False,True,1,False
+267,MSVD,mF6ijhSrbBQ_32_40,5,an otter,is laying down in,the snow,True,True,True,True,False,False,1,False
+268,MSVD,mF6ijhSrbBQ_32_40,6,a brown otter,laying in,the snow,True,True,True,True,False,True,1,False
+269,MSVD,mF6ijhSrbBQ_32_40,7,a brown otter,is laying down in,the snow,True,True,True,True,False,True,1,False
+270,MSVD,mF6ijhSrbBQ_32_40,8,an otter,running in,the snow,True,True,True,True,False,True,1,False
+271,MSVD,mF6ijhSrbBQ_32_40,9,a brown otter,is laying in,the snow,True,True,True,True,False,True,1,False
+272,MSVD,mF6ijhSrbBQ_32_40,10,an otter,is walking in,the snow,True,True,True,True,False,True,1,False
+273,MSVD,mF6ijhSrbBQ_32_40,11,a brown otter,is walking in,the snow,True,True,True,True,False,True,1,False
+274,MSVD,mF6ijhSrbBQ_32_40,12,otter,has color,brown,True,True,True,False,False,False,1,False
+275,MSVD,mF6ijhSrbBQ_32_40,13,otter,is in,snow,True,True,True,False,False,True,1,False
+276,MSVD,nZSFn51l3hc_480_485,1,a person,slicing,a piece of meat,True,True,True,True,False,False,1,False
+277,MSVD,nZSFn51l3hc_480_485,2,a piece of meat,on,a cutting board,True,True,True,True,False,False,1,False
+278,MSVD,nZSFn51l3hc_480_485,3,a person,cutting,raw meat,True,True,True,True,False,False,1,False
+279,MSVD,nZSFn51l3hc_480_485,4,raw meat,on,a cutting board,True,True,True,True,False,False,1,False
+280,MSVD,nZSFn51l3hc_480_485,5,a person,cutting,a piece of meat,True,True,True,True,False,True,1,False
+281,MSRVTT,video7145,1,a woman,wearing,glasses,True,True,True,False,False,False,1,False
+282,MSRVTT,video7145,2,a woman,on,a bbc tv show,True,True,True,True,False,False,1,False
+283,MSRVTT,video7145,3,a woman,on,bbc news,True,True,True,True,False,False,1,False
+284,MSRVTT,video7145,4,james robinson,on,bbc news,True,True,True,True,False,False,1,False
+285,MSRVTT,video7247,1,scotland,vs,england,True,True,True,True,False,False,1,False
+286,MSRVTT,video7247,2,scotland,vs,australia,True,True,True,True,False,False,1,False
+287,MSRVTT,video7247,3,scotland,vs,new zealand,True,True,True,True,False,False,1,False
+288,MSRVTT,video7247,4,a rugby game,is being played on,a field,True,True,True,True,False,False,1,False
+289,MSRVTT,video7247,5,a group of rugby players,are playing on,a field,True,True,True,True,False,False,1,False
+290,MSRVTT,video7247,6,a game of rugby,is being played on,a field,True,True,True,True,False,False,1,False
+291,MSRVTT,video7247,7,a rugby player,running with,the ball,True,True,True,True,False,False,1,False
+292,MSRVTT,video7247,8,a rugby player,running on,the field,True,True,True,False,False,False,1,False
+293,MSRVTT,video7247,9,a rugby player,running on,a field,True,True,True,False,True,True,1,False
+294,MSRVTT,video7252,1,man,wearing,suit,True,True,True,False,False,False,1,False
+295,MSRVTT,video7252,2,man,wearing,tie,True,True,True,False,False,False,1,False
+296,MSRVTT,video7252,3,man,speaking at,bbc event,True,True,True,True,False,False,1,False
+297,MSRVTT,video7252,4,bbc news tv screen,displays,man,True,True,True,False,False,False,1,False
+298,MSRVTT,video7252,5,man,on,bbc news,True,True,True,True,False,False,1,False
+299,MSRVTT,video7252,6,man,on,tv news show,True,True,True,True,False,False,1,False
+300,MSRVTT,video7252,7,man,on,tv screen,True,True,True,True,False,False,1,False
+301,MSRVTT,video7252,8,bbc news tv show,features,man,True,True,True,False,False,False,1,False
+302,MSRVTT,video7252,9,bbc news,associated with,charlie hebdo,True,True,True,False,False,False,I,False
+303,MSRVTT,video7252,10,charlie hebdo,associated with,bbc,True,True,True,False,False,False,I,False
+304,MSRVTT,video7252,11,bbc news,displays text,je suis charlie hebdo,True,True,True,False,False,False,I,False
+305,MSRVTT,video7252,12,bbc news anchor,on,tv screen,True,True,True,True,False,False,1,False
+306,MSRVTT,video7312,1,woman,running on,track,True,True,True,True,False,False,1,False
+307,MSRVTT,video7312,2,track,in,sand,True,True,True,True,False,False,1,False
+308,MSRVTT,video7312,3,man,standing on,track,True,True,True,True,False,False,1,False
+309,MSRVTT,video7312,4,young girl,running on,track,True,True,True,True,False,False,1,False
+310,MSRVTT,video7312,5,girl,running on,track,True,True,True,True,False,False,1,False
+311,MSRVTT,video7312,6,girl,wearing,pink shirt,True,True,True,False,False,False,1,False
+312,MSRVTT,video7312,7,woman,wearing,pink shirt,True,True,True,False,False,False,1,False
+313,MSRVTT,video7312,8,young girl,wearing,pink shirt,True,True,True,False,False,False,1,False
+314,MSRVTT,video7312,9,woman,jumping on,track,True,True,True,True,False,True,1,False
+315,MSRVTT,video7312,10,girl,doing,long jump,True,True,True,True,False,False,1,False
+316,MSRVTT,video7312,11,young girl,laying on,ground,True,True,True,True,False,False,1,False
+317,MSRVTT,video7312,12,ground,in middle of,track,True,True,True,False,False,False,1,False
+318,MSRVTT,video7312,13,girl,sitting on,ground,True,True,True,True,False,False,1,False
+319,MSRVTT,video7312,14,little girl,sitting on,ground,True,True,True,True,False,False,1,False
+320,MSRVTT,video7312,15,young girl,sitting on,ground,True,True,True,True,False,True,1,False
+321,MSRVTT,video7330,1,food,on,white plate,True,True,True,True,False,False,1,False
+322,MSRVTT,video7330,2,white plate,has,food,True,True,True,False,False,False,1,False
+323,MSRVTT,video7330,3,plate of food,on,table,True,True,True,True,False,False,1,False
+324,MSRVTT,video7330,4,sauce,on,plate of food,True,True,True,True,False,False,1,False
+325,MSRVTT,video7330,5,sauces,with,plate of food,True,True,True,True,False,False,1,False
+326,MSRVTT,video7330,6,condiments,with,plate of food,True,True,True,True,False,False,1,False
+327,MSRVTT,video7330,7,boo kalong yam,from,thailand,True,True,True,False,False,False,I,False
+328,MSRVTT,video7330,8,boo karong yam,from,thailand,True,True,True,False,False,False,I,False
+329,MSRVTT,video7330,9,boo kang yam,from,thailand,True,True,True,False,False,False,I,False
+330,MSRVTT,video7330,10,plate,has,fish,True,True,True,False,False,False,1,False
+331,MSRVTT,video7330,11,plate,has,vegetables,True,True,True,False,False,False,1,False
+332,MSRVTT,video7330,12,plate of fish and vegetables,on,table,True,True,True,True,False,False,1,False
+333,MSRVTT,video7330,13,plate of food,with,fork,True,True,True,True,False,False,1,False
+334,MSRVTT,video7330,14,plate of food,with,spoon,True,True,True,True,False,False,1,False
+335,MSRVTT,video7330,15,plate of food,served with,chopsticks,True,True,True,True,False,False,1,False
+336,MSRVTT,video7365,1,man,has,mustache,True,True,True,False,False,False,1,False
+337,MSRVTT,video7365,2,man,in front of,cafe,True,True,True,True,False,False,1,False
+338,MSRVTT,video7365,3,cartoon character,sitting at,table,True,True,True,True,False,False,1,False
+339,MSRVTT,video7365,4,cartoon character,in front of,cafe,True,True,True,True,False,False,1,False
+340,MSRVTT,video7365,5,cartoon character,standing in front of,cafe,True,True,True,True,False,True,1,False
+341,MSRVTT,video7365,6,cartoon character,reading,newspaper,True,True,True,True,False,False,1,False
+342,MSRVTT,video7365,7,cartoon character,in,cafe,True,True,True,True,False,True,1,False
+343,MSRVTT,video7365,8,cartoon character,in,restaurant,True,True,True,True,False,False,1,False
+344,MSRVTT,video7365,9,man,sitting at,table,True,True,True,True,False,False,1,False
+345,MSRVTT,video7365,10,woman,sitting at,table,True,True,True,True,False,False,1,False
+346,MSRVTT,video7365,11,table,in,restaurant,True,True,True,True,False,False,1,False
+347,MSRVTT,video7365,12,old man,in,restaurant,True,True,True,True,False,False,1,False
+348,MSRVTT,video7365,13,woman,in,restaurant,True,True,True,True,False,False,1,False
+349,MSRVTT,video7365,14,old man,sitting at,table,True,True,True,True,False,False,1,False
+350,MSRVTT,video7365,15,animated couple,sitting at,table,True,True,True,True,False,False,1,False
+351,MSRVTT,video7365,16,animated couple,in,restaurant,True,True,True,True,False,False,1,False
+352,MSRVTT,video7365,17,cartoon man,sitting at,table,True,True,True,True,False,False,1,False
+353,MSRVTT,video7365,18,cartoon woman,sitting at,table,False,True,False,False,False,False,1,False
+354,MSRVTT,video7365,19,animated man,sitting at,table,True,True,True,True,False,False,1,False
+355,MSRVTT,video7365,20,animated woman,sitting at,table,False,True,False,False,False,False,1,False
+356,MSRVTT,video7365,21,table,in,cafe,True,True,True,True,False,False,1,False
+357,MSRVTT,video7365,22,cartoon couple,sitting at,table,True,True,True,True,False,False,1,False
+358,MSRVTT,video7365,23,cartoon couple,in,restaurant,True,True,True,True,False,False,1,False
+359,MSRVTT,video7365,24,woman,standing in front of,restaurant,True,True,True,True,False,True,1,False
+360,MSRVTT,video7375,1,man,sitting at,table,True,True,True,True,False,False,1,False
+361,MSRVTT,video7375,2,table,with,piggy bank,True,True,True,True,False,False,1,False
+362,MSRVTT,video7375,3,photo,is,black and white,True,True,True,True,False,False,1,False
+363,MSRVTT,video7375,4,photo,of,man talking,True,True,True,True,False,False,1,True
+364,MSRVTT,video7375,5,man,wearing,hat,True,True,True,True,False,False,1,False
+365,MSRVTT,video7375,6,man,talking to,camera,True,True,True,True,False,False,1,False
+366,MSRVTT,video7375,7,photo,of,man,True,True,True,True,False,False,1,False
+367,MSRVTT,video7375,8,man,with,hands up,True,True,True,True,False,False,1,False
+368,MSRVTT,video7375,9,image,is,black and white,True,True,True,False,False,False,1,False
+369,MSRVTT,video7375,10,image,of,man,True,True,True,True,False,False,1,False
+370,MSRVTT,video7375,11,man,in,black and white shirt,True,True,True,True,False,False,1,False
+371,MSRVTT,video7375,12,man,in,hat,True,True,True,True,False,True,1,False
+372,MSRVTT,video7375,13,man,with,fist up,True,True,True,True,False,False,1,False
+373,MSRVTT,video7375,14,man,with,hands out,True,True,True,True,False,False,1,False
+374,MSRVTT,video7375,15,man,pointing at,something,True,True,True,True,False,False,1,False
+375,MSRVTT,video7375,16,two men,sitting on,couch,True,True,True,True,False,False,1,False
+376,MSRVTT,video7375,17,couch,in,black and white photo,True,True,True,True,False,False,1,False
+377,MSRVTT,video7472,1,a young boy,holding,a microphone,True,True,True,True,False,False,1,False
+378,MSRVTT,video7472,2,a young boy,in front of,a microphone,True,True,True,True,False,True,1,False
+379,MSRVTT,video7472,3,a woman,sitting in front of,a red chair,True,True,True,True,False,False,1,False
+380,MSRVTT,video7472,4,a woman,sitting on,a red chair,True,True,True,True,False,True,1,False
+381,MSRVTT,video7472,5,a woman,at,the voice of the philippines,True,True,True,True,False,False,1,False
+382,MSRVTT,video7472,6,a young boy,standing on,stage,True,True,True,True,False,False,1,False
+383,MSRVTT,video7472,7,a young boy,with,a microphone,True,True,True,True,False,True,1,False
+384,MSRVTT,video7472,8,a young boy,wearing,a red jacket,True,True,True,False,False,False,1,False
+385,MSRVTT,video7472,9,a young boy,singing on,the voice philippines,True,True,True,True,False,False,1,False
+386,MSRVTT,video7472,10,a man,wearing,a brown shirt,True,True,True,False,False,False,1,False
+387,MSRVTT,video7472,11,a man,talking on,the voice of philippines,True,True,True,True,False,False,1,False
+388,MSRVTT,video7472,12,adrian santos,on,the voice of philippines,True,True,True,False,False,False,I,False
+389,MSRVTT,video7472,13,a young boy,wearing,a pink shirt,True,True,True,False,False,False,1,False
+390,MSRVTT,video7472,14,a young boy,on,the voice,True,True,True,True,False,False,1,False
+391,MSRVTT,video7472,15,a young boy,singing on,the voice of the philippines,True,True,True,True,False,False,1,False
+392,MSRVTT,video7472,16,a young boy,wearing,a pink jacket,True,True,True,False,False,False,1,False
+393,MSRVTT,video7472,17,a young boy,on,the voice of the philippines,True,True,True,True,False,True,1,False
+394,MSRVTT,video7472,18,a young boy,singing on,the voice,True,True,True,True,False,True,1,False
+395,MSRVTT,video7552,1,screenshot,of,game,True,True,True,True,False,False,1,False
+396,MSRVTT,video7552,2,game,with,green hill,True,True,True,True,False,False,1,False
+397,MSRVTT,video7552,3,green hill,in,background,True,True,True,True,False,False,1,False
+398,MSRVTT,video7552,4,green car,on,green hill,True,True,True,True,False,False,1,False
+399,MSRVTT,video7552,5,car,on,green hill,True,True,True,True,False,False,1,False
+400,MSRVTT,video7552,6,screenshot,of,minecraft game,True,True,True,True,False,False,1,False
+401,MSRVTT,video7552,7,green hill,in,video game,True,True,True,True,False,False,1,False
+402,MSRVTT,video7552,8,game,with,green screen,True,True,True,True,False,False,1,False
+403,MSRVTT,video7552,9,game,in,green field,True,True,True,True,False,False,1,False
+404,MSRVTT,video7552,10,man,riding,horse,True,True,True,True,False,False,1,False
+405,MSRVTT,video7552,11,man,riding,bike,True,True,True,True,False,False,1,False
+406,MSRVTT,video7552,12,person,riding,bike,True,True,True,True,False,False,1,False
+407,MSRVTT,video7552,13,game,with,green field,True,True,True,True,False,True,1,False
+408,MSRVTT,video7552,14,person riding bike,in front of,orange sky,False,True,False,False,False,False,1,True
+409,MSRVTT,video7552,15,man,in,hat,True,True,True,True,False,False,1,False
+410,MSRVTT,video7552,16,character,in,video game,True,True,True,True,False,False,1,False
+411,MSRVTT,video7552,17,character,in front of,building,True,True,True,True,False,False,1,False
+412,MSRVTT,video7552,18,character,in,game,True,True,True,True,False,False,1,False
+413,MSRVTT,video7632,1,a man,wearing,a white shirt,True,True,True,False,False,False,1,False
+414,MSRVTT,video7632,2,a man,standing in,an office,True,True,True,True,False,False,1,False
+415,MSRVTT,video7632,3,a house,has,two windows,True,True,True,False,False,False,1,False
+416,MSRVTT,video7632,4,a house,under,a dark sky,True,True,True,False,False,False,1,False
+417,MSRVTT,video7632,5,a person,walking down,a path,True,True,True,True,False,False,1,False
+418,MSRVTT,video7632,6,a person,walking in,the dark,True,True,True,False,False,False,1,False
+419,MSRVTT,video7632,7,the silhouette of a person,walking down,a street,True,True,True,True,False,False,1,False
+420,MSRVTT,video7632,8,the silhouette of a person,walking at,night,True,True,True,False,False,False,1,False
+421,MSRVTT,video7632,9,the silhouette of a person,walking down,a path,True,True,True,True,False,False,1,False
+422,MSRVTT,video7632,10,a path,in front of,a brick building,True,True,True,True,False,False,1,False
+423,MSRVTT,video7632,11,a person,is walking down,a dark path,True,True,True,True,False,False,1,False
+424,MSRVTT,video7632,12,a dark path,in front of,a brick building,True,True,True,True,False,False,1,False
+425,MSRVTT,video7632,13,a man,is walking down,a dark path,True,True,True,True,False,False,1,False
+426,MSRVTT,video7632,14,a dark path,in front of,a red brick building,True,True,True,True,False,False,1,False
+427,MSRVTT,video7632,15,a man,is walking down,a path,True,True,True,True,False,False,1,False
+428,MSRVTT,video7632,16,a man,walking at,night,True,True,True,False,False,False,1,False
+429,MSRVTT,video7632,17,an old mansion,has,dark clouds in the sky,True,True,True,False,False,False,1,False
+430,MSRVTT,video7632,18,dark clouds,in,the sky,True,True,True,True,False,False,1,False
+431,MSRVTT,video7632,19,a mansion,with,a dark sky,True,True,True,True,False,False,1,False
+432,MSRVTT,video7632,20,a dark sky,in front of,a mansion,True,True,True,True,False,False,1,False
+433,MSRVTT,video7632,21,a dark and stormy night,in front of,a mansion,True,True,True,True,False,False,1,False
+434,MSRVTT,video7777,1,piece of bread,on,plate,True,True,True,True,False,False,1,False
+435,MSRVTT,video7777,2,person,cutting,potato,True,True,True,True,False,False,1,False
+436,MSRVTT,video7777,3,potato,on,plate,True,True,True,True,False,False,1,False
+437,MSRVTT,video7777,4,person,slicing,piece of bread,True,True,True,True,False,False,1,False
+438,MSRVTT,video7777,5,person,slicing,banana,True,True,True,True,False,False,1,False
+439,MSRVTT,video7777,6,banana,into,bowl,True,True,True,True,False,False,1,False
+440,MSRVTT,video7777,7,person,using,knife,True,True,True,True,False,False,1,False
+441,MSRVTT,video7777,8,knife,used to cut,potato,True,True,True,False,False,False,1,False
+442,MSRVTT,video7777,9,person,slicing,potato,True,True,True,True,False,True,1,False
+443,MSRVTT,video7777,10,person,cutting with,knife,True,True,True,False,False,True,1,False
+444,MSRVTT,video7777,11,person,slicing with,knife,True,True,True,False,False,True,1,False
+445,MSRVTT,video7777,12,person,cutting up,potato,True,True,True,True,False,True,1,False
+446,MSRVTT,video7777,13,person,slicing banana with,knife,True,True,True,False,False,True,1,False
+447,MSRVTT,video7777,14,person,cutting banana with,knife,True,True,True,False,False,True,1,False
+448,MSRVTT,video7920,1,woman,is standing next to,white horse,True,True,True,True,False,False,1,False
+449,MSRVTT,video7920,2,horse,is,white,True,True,True,True,False,False,1,False
+450,MSRVTT,video7920,3,woman,is standing on,stage,True,True,True,True,False,False,1,False
+451,MSRVTT,video7920,4,woman,in front of,forest,True,True,True,True,False,False,1,False
+452,MSRVTT,video7920,5,stage,in front of,forest,True,True,True,True,False,False,1,False
+453,MSRVTT,video7920,6,woman,in front of,curtain,True,True,True,True,False,False,1,False
+454,MSRVTT,video7920,7,stage,in front of,curtain,True,True,True,True,False,False,1,False
+455,MSRVTT,video7920,8,woman,in,white dress,True,True,True,True,False,False,1,False
+456,MSRVTT,video7920,9,woman,wearing,white dress,True,True,True,False,False,True,1,False
+457,MSRVTT,video7920,10,dress,is,white,True,True,True,True,False,False,1,False
+458,MSRVTT,video7920,11,woman,standing on,stage,True,True,True,True,False,True,1,False
+459,MSRVTT,video7920,12,woman,dancing on,stage,True,True,True,True,False,True,1,False
+460,MSRVTT,video7976,1,boy,is wearing,black jacket,True,True,True,True,False,False,1,False
+461,MSRVTT,video7976,2,boy,holding,cell phone,True,True,True,True,False,False,1,False
+462,MSRVTT,video7976,3,young boy,playing,electric guitar,True,True,True,True,False,False,1,False
+463,MSRVTT,video7976,4,young boy,in,room,True,True,True,True,False,False,1,False
+464,MSRVTT,video7976,5,young boy,in,kitchen,True,True,True,True,False,False,1,False
+465,MSRVTT,video7976,6,man,playing,electric guitar,True,True,True,True,False,False,1,False
+466,MSRVTT,video7976,7,man,in,room,True,True,True,True,False,False,1,False
+467,MSRVTT,video7976,8,young boy,playing,guitar,True,True,True,True,False,False,1,False
+468,MSRVTT,video7976,9,electric guitar,in,room,True,True,True,True,False,False,1,False
+469,MSRVTT,video7976,10,electric guitar,in,kitchen,True,True,True,True,False,False,1,False
+470,MSRVTT,video7976,11,guitar,in,room,True,True,True,True,False,False,1,False
+471,MSRVTT,video7982,1,a man,is standing in the middle of,a living room,True,True,True,True,False,False,1,False
+472,MSRVTT,video7982,2,a man,is standing in,a living room,True,True,True,True,False,True,1,False
+473,MSRVTT,video7982,3,a man,wearing,a white shirt,True,True,True,False,False,False,1,False
+474,MSRVTT,video7982,4,a man,standing in front of,a window,True,True,True,True,False,False,1,False
+475,MSRVTT,video7982,5,a man,standing next to,a window,True,True,True,True,False,True,1,False
+476,MSRVTT,video7982,6,a man,looking out,the window,True,True,True,True,False,True,1,False
+477,MSRVTT,video7982,7,a man,looking out of,a window,True,True,True,True,False,True,1,False
+478,MSRVTT,video7982,8,a person,pouring,water,True,True,True,True,False,False,1,False
+479,MSRVTT,video7982,9,a person,pouring water into,a glass,True,True,True,True,False,False,1,False
+480,MSRVTT,video7982,10,a red volkswagen polo,parked in front of,a house,True,True,True,True,False,False,1,False
+481,MSRVTT,video7982,11,the volkswagen polo,is parked in front of,a house,True,True,True,True,False,False,1,False
+482,MSRVTT,video7982,12,volkswagen polo,color,red,True,True,True,False,False,False,1,False
+483,MSRVTT,video7982,13,a man,is standing in front of,a red car,True,True,True,True,False,False,1,False
+484,MSRVTT,video7982,14,a car,color,red,True,True,True,False,False,False,1,False
+485,MSRVTT,video8087,1,assassin's creed iii,has video type,trailer,True,True,True,False,False,False,1,False
+486,MSRVTT,video8087,2,assassin's creed iii,associated with,elizabeth taylor dance,True,True,True,False,False,False,I,False
+487,MSRVTT,video8087,3,don't get in my way,performer,taylor swift,True,True,True,False,False,False,1,False
+488,MSRVTT,video8087,4,don't get in my way,featured artist,rihanna,True,True,True,False,False,False,1,False
+489,MSRVTT,video8087,5,don't get in my way,media format,music video,True,True,True,False,False,False,1,False
+490,MSRVTT,video8087,6,don't get in my way,associated with,assassin's creed,True,True,True,False,False,False,I,False
+491,MSRVTT,video8087,7,ariana grande,performer of,don't get away,True,True,True,False,False,False,I,False
+492,MSRVTT,video8087,8,woman in a dress,sitting next to,man in a wig,True,True,True,True,False,False,1,False
+493,MSRVTT,video8087,9,woman,wearing,dress,True,True,True,False,False,False,1,False
+494,MSRVTT,video8087,10,man,wearing,wig,True,True,True,False,False,False,1,False
+495,MSRVTT,video8087,11,man,equipped with,bow and arrow,True,True,True,False,False,False,1,False
+496,MSRVTT,video8087,12,assassin's creed,phrase,how many fools can kill today?,True,True,True,False,False,False,I,False
+497,MSRVTT,video8087,13,assassin's creed,phrase,too many to count,True,True,True,False,False,False,I,False
+498,MSRVTT,video8087,14,assassin's creed,phrase,don't get in my way,True,True,True,False,False,False,I,False
+499,MSRVTT,video8087,15,assassin's creed,phrase,tomahawk chop,True,True,True,False,False,False,I,False

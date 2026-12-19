@@ -1,0 +1,3354 @@
+{
+ "meta": {
+  "model": "gemini-3.6-flash",
+  "models_not_served": {
+   "gemini-2.0-flash": "HTTP 404 NOT_FOUND: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",
+   "gemini-2.5-flash": "HTTP 404 NOT_FOUND: This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started)."
+  },
+  "original_models": "gemini-2.0-flash (MSVD code), gemini-2.5-flash (data2 code)",
+  "parser": "ast.literal_eval",
+  "max_retries": 3,
+  "started_utc": "2026-12-15 13:00:37"
+ },
+ "videos": {
+  "fr9H1WLcF1A_326_336": {
+   "dataset": "MSVD",
+   "captions": [
+    "a man is riding a horse in a yard",
+    "a group of children playing in a yard with a sailor hat",
+    "a group of children playing in a yard",
+    "a group of people playing baseball in a yard",
+    "a group of people playing in a park",
+    "a group of people playing in a yard",
+    "a group of people playing baseball in a park",
+    "a group of people playing in the dirt",
+    "a man is laying on the ground in a park",
+    "a man is laying on the ground in front of a fence",
+    "a man and a boy are playing in the yard",
+    "a man with a chainsaw in front of a house",
+    "a group of people playing in the yard",
+    "a group of kids playing in the yard",
+    "a group of kids playing in the street",
+    "a man throws a frisbee in front of a house",
+    "a man is playing with a dog in a yard",
+    "a man is playing with his dog in the yard",
+    "a group of children playing in a yard with leaves on the ground",
+    "two children playing in a yard with leaves on the ground"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 23,
+   "triples": [
+    [
+     "a man",
+     "is riding",
+     "a horse"
+    ],
+    [
+     "a man",
+     "is riding in",
+     "a yard"
+    ],
+    [
+     "a group of children",
+     "playing in",
+     "a yard"
+    ],
+    [
+     "a group of children",
+     "with",
+     "a sailor hat"
+    ],
+    [
+     "a group of people",
+     "playing",
+     "baseball"
+    ],
+    [
+     "a group of people",
+     "playing in",
+     "a yard"
+    ],
+    [
+     "a group of people",
+     "playing in",
+     "a park"
+    ],
+    [
+     "a group of people",
+     "playing in",
+     "the dirt"
+    ],
+    [
+     "a man",
+     "is laying on",
+     "the ground"
+    ],
+    [
+     "a man",
+     "laying in",
+     "a park"
+    ],
+    [
+     "a man",
+     "laying in front of",
+     "a fence"
+    ],
+    [
+     "a man and a boy",
+     "are playing in",
+     "the yard"
+    ],
+    [
+     "a man",
+     "with",
+     "a chainsaw"
+    ],
+    [
+     "a man",
+     "in front of",
+     "a house"
+    ],
+    [
+     "a group of kids",
+     "playing in",
+     "the yard"
+    ],
+    [
+     "a group of kids",
+     "playing in",
+     "the street"
+    ],
+    [
+     "a man",
+     "throws",
+     "a frisbee"
+    ],
+    [
+     "a man",
+     "throws frisbee in front of",
+     "a house"
+    ],
+    [
+     "a man",
+     "is playing with",
+     "a dog"
+    ],
+    [
+     "a man",
+     "playing with dog in",
+     "a yard"
+    ],
+    [
+     "a man",
+     "is playing with",
+     "his dog"
+    ],
+    [
+     "leaves",
+     "are on",
+     "the ground"
+    ],
+    [
+     "two children",
+     "playing in",
+     "a yard"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a man\", \"is riding\", \"a horse\"),\n    (\"a man\", \"is riding in\", \"a yard\"),\n    (\"a group of children\", \"playing in\", \"a yard\"),\n    (\"a group of children\", \"with\", \"a sailor hat\"),\n    (\"a group of people\", \"playing\", \"baseball\"),\n    (\"a group of people\", \"playing in\", \"a yard\"),\n    (\"a group of people\", \"playing in\", \"a park\"),\n    (\"a group of people\", \"playing in\", \"the dirt\"),\n    (\"a man\", \"is laying on\", \"the ground\"),\n    (\"a man\", \"laying in\", \"a park\"),\n    (\"a man\", \"laying in front of\", \"a fence\"),\n    (\"a man and a boy\", \"are playing in\", \"the yard\"),\n    (\"a man\", \"with\", \"a chainsaw\"),\n    (\"a man\", \"in front of\", \"a house\"),\n    (\"a group of kids\", \"playing in\", \"the yard\"),\n    (\"a group of kids\", \"playing in\", \"the street\"),\n    (\"a man\", \"throws\", \"a frisbee\"),\n    (\"a man\", \"throws frisbee in front of\", \"a house\"),\n    (\"a man\", \"is playing with\", \"a dog\"),\n    (\"a man\", \"playing with dog in\", \"a yard\"),\n    (\"a man\", \"is playing with\", \"his dog\"),\n    (\"leaves\", \"are on\", \"the ground\"),\n    (\"two children\", \"playing in\", \"a yard\")\n]"
+   ]
+  },
+  "g36ho6UrBz0_5_20": {
+   "dataset": "MSVD",
+   "captions": [
+    "a man playing a guitar in front of a house",
+    "a man playing a guitar on a patio",
+    "a man in a suit playing a guitar outside"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 8,
+   "triples": [
+    [
+     "a man",
+     "playing",
+     "a guitar"
+    ],
+    [
+     "a man",
+     "in front of",
+     "a house"
+    ],
+    [
+     "a guitar",
+     "in front of",
+     "a house"
+    ],
+    [
+     "a man",
+     "on",
+     "a patio"
+    ],
+    [
+     "a guitar",
+     "on",
+     "a patio"
+    ],
+    [
+     "a man",
+     "in",
+     "a suit"
+    ],
+    [
+     "a man",
+     "playing outside",
+     "a guitar"
+    ],
+    [
+     "a man",
+     "playing",
+     "outside"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a man\", \"playing\", \"a guitar\"),\n    (\"a man\", \"in front of\", \"a house\"),\n    (\"a guitar\", \"in front of\", \"a house\"),\n    (\"a man\", \"on\", \"a patio\"),\n    (\"a guitar\", \"on\", \"a patio\"),\n    (\"a man\", \"in\", \"a suit\"),\n    (\"a man\", \"playing outside\", \"a guitar\"),\n    (\"a man\", \"playing\", \"outside\")\n]"
+   ]
+  },
+  "gMqKUPeTAkg_17_30": {
+   "dataset": "MSVD",
+   "captions": [
+    "a black cat drinking water from a sink",
+    "a black cat drinking from a sink",
+    "a black cat drinking water from a faucet"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 7,
+   "triples": [
+    [
+     "a black cat",
+     "drinking",
+     "water"
+    ],
+    [
+     "a black cat",
+     "drinking from",
+     "a sink"
+    ],
+    [
+     "a black cat",
+     "drinking water from",
+     "a sink"
+    ],
+    [
+     "a black cat",
+     "drinking from",
+     "a faucet"
+    ],
+    [
+     "a black cat",
+     "drinking water from",
+     "a faucet"
+    ],
+    [
+     "water",
+     "from",
+     "a sink"
+    ],
+    [
+     "water",
+     "from",
+     "a faucet"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a black cat\", \"drinking\", \"water\"),\n    (\"a black cat\", \"drinking from\", \"a sink\"),\n    (\"a black cat\", \"drinking water from\", \"a sink\"),\n    (\"a black cat\", \"drinking from\", \"a faucet\"),\n    (\"a black cat\", \"drinking water from\", \"a faucet\"),\n    (\"water\", \"from\", \"a sink\"),\n    (\"water\", \"from\", \"a faucet\")\n]"
+   ]
+  },
+  "ggic669elLM_200_215": {
+   "dataset": "MSVD",
+   "captions": [
+    "a man in a suit holding a skeleton on stage",
+    "a man holding a skeleton on a stage",
+    "a man in a suit holding a skeleton on a stage",
+    "a man is holding a skeleton on stage",
+    "a man holding a skeleton on stage",
+    "a man in a suit standing next to a skeleton",
+    "a man standing on stage with a skeleton in his hand",
+    "a man standing next to a skeleton on stage"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 12,
+   "triples": [
+    [
+     "man",
+     "in",
+     "suit"
+    ],
+    [
+     "man",
+     "holding",
+     "skeleton"
+    ],
+    [
+     "man",
+     "on",
+     "stage"
+    ],
+    [
+     "man",
+     "standing next to",
+     "skeleton"
+    ],
+    [
+     "man",
+     "standing on",
+     "stage"
+    ],
+    [
+     "man",
+     "with",
+     "skeleton"
+    ],
+    [
+     "man",
+     "has",
+     "hand"
+    ],
+    [
+     "skeleton",
+     "in",
+     "hand"
+    ],
+    [
+     "skeleton",
+     "on",
+     "stage"
+    ],
+    [
+     "man in suit",
+     "holding",
+     "skeleton"
+    ],
+    [
+     "man in suit",
+     "standing next to",
+     "skeleton"
+    ],
+    [
+     "man in suit",
+     "on",
+     "stage"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"man\", \"in\", \"suit\"),\n    (\"man\", \"holding\", \"skeleton\"),\n    (\"man\", \"on\", \"stage\"),\n    (\"man\", \"standing next to\", \"skeleton\"),\n    (\"man\", \"standing on\", \"stage\"),\n    (\"man\", \"with\", \"skeleton\"),\n    (\"man\", \"has\", \"hand\"),\n    (\"skeleton\", \"in\", \"hand\"),\n    (\"skeleton\", \"on\", \"stage\"),\n    (\"man in suit\", \"holding\", \"skeleton\"),\n    (\"man in suit\", \"standing next to\", \"skeleton\"),\n    (\"man in suit\", \"on\", \"stage\")\n]"
+   ]
+  },
+  "gtIz1u8g1F0_3_13": {
+   "dataset": "MSVD",
+   "captions": [
+    "two elephants walking on the sand near a body of water",
+    "two elephants walking on the sand",
+    "a group of elephants walking on a dirt road",
+    "a mother and baby elephant walking on the sand",
+    "a group of elephants walking on the sand",
+    "a group of elephants walking down a dirt road",
+    "two elephants walking on the sand next to a river",
+    "a group of elephants walking in the sand",
+    "a group of elephants walking across a dirt road",
+    "two elephants walking down a dirt road",
+    "a mother and baby elephant walking on a dirt road",
+    "a large elephant walking down a dirt road",
+    "a mother elephant and her calf walking on a dirt road",
+    "an elephant walking down a dirt road"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 17,
+   "triples": [
+    [
+     "two elephants",
+     "walking on",
+     "sand"
+    ],
+    [
+     "two elephants",
+     "walking near",
+     "body of water"
+    ],
+    [
+     "group of elephants",
+     "walking on",
+     "dirt road"
+    ],
+    [
+     "mother elephant",
+     "walking on",
+     "sand"
+    ],
+    [
+     "baby elephant",
+     "walking on",
+     "sand"
+    ],
+    [
+     "group of elephants",
+     "walking on",
+     "sand"
+    ],
+    [
+     "group of elephants",
+     "walking down",
+     "dirt road"
+    ],
+    [
+     "two elephants",
+     "walking next to",
+     "river"
+    ],
+    [
+     "group of elephants",
+     "walking in",
+     "sand"
+    ],
+    [
+     "group of elephants",
+     "walking across",
+     "dirt road"
+    ],
+    [
+     "two elephants",
+     "walking down",
+     "dirt road"
+    ],
+    [
+     "mother elephant",
+     "walking on",
+     "dirt road"
+    ],
+    [
+     "baby elephant",
+     "walking on",
+     "dirt road"
+    ],
+    [
+     "large elephant",
+     "walking down",
+     "dirt road"
+    ],
+    [
+     "mother elephant",
+     "walking with",
+     "her calf"
+    ],
+    [
+     "calf",
+     "walking on",
+     "dirt road"
+    ],
+    [
+     "elephant",
+     "walking down",
+     "dirt road"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"two elephants\", \"walking on\", \"sand\"),\n    (\"two elephants\", \"walking near\", \"body of water\"),\n    (\"group of elephants\", \"walking on\", \"dirt road\"),\n    (\"mother elephant\", \"walking on\", \"sand\"),\n    (\"baby elephant\", \"walking on\", \"sand\"),\n    (\"group of elephants\", \"walking on\", \"sand\"),\n    (\"group of elephants\", \"walking down\", \"dirt road\"),\n    (\"two elephants\", \"walking next to\", \"river\"),\n    (\"group of elephants\", \"walking in\", \"sand\"),\n    (\"group of elephants\", \"walking across\", \"dirt road\"),\n    (\"two elephants\", \"walking down\", \"dirt road\"),\n    (\"mother elephant\", \"walking on\", \"dirt road\"),\n    (\"baby elephant\", \"walking on\", \"dirt road\"),\n    (\"large elephant\", \"walking down\", \"dirt road\"),\n    (\"mother elephant\", \"walking with\", \"her calf\"),\n    (\"calf\", \"walking on\", \"dirt road\"),\n    (\"elephant\", \"walking down\", \"dirt road\")\n]"
+   ]
+  },
+  "hJFBXHtxKIc_204_209": {
+   "dataset": "MSVD",
+   "captions": [
+    "a person is cooking sausages in a pot on the stove",
+    "a person pouring sausages into a pot on the stove",
+    "a person pouring sauce into a pot of sausages",
+    "a person pouring wine into a pot of sausages",
+    "a person pouring wine into a pot on the stove",
+    "a person pouring sauce into a pot on the stove",
+    "a person pouring a bottle of wine into a pot of sausages"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 14,
+   "triples": [
+    [
+     "person",
+     "is cooking",
+     "sausages"
+    ],
+    [
+     "sausages",
+     "in",
+     "pot"
+    ],
+    [
+     "pot",
+     "on",
+     "stove"
+    ],
+    [
+     "person",
+     "pouring",
+     "sausages"
+    ],
+    [
+     "sausages",
+     "into",
+     "pot"
+    ],
+    [
+     "person",
+     "pouring",
+     "sauce"
+    ],
+    [
+     "sauce",
+     "into",
+     "pot of sausages"
+    ],
+    [
+     "sauce",
+     "into",
+     "pot"
+    ],
+    [
+     "person",
+     "pouring",
+     "wine"
+    ],
+    [
+     "wine",
+     "into",
+     "pot of sausages"
+    ],
+    [
+     "wine",
+     "into",
+     "pot"
+    ],
+    [
+     "person",
+     "pouring",
+     "bottle of wine"
+    ],
+    [
+     "bottle of wine",
+     "into",
+     "pot of sausages"
+    ],
+    [
+     "pot",
+     "contains",
+     "sausages"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"person\", \"is cooking\", \"sausages\"),\n    (\"sausages\", \"in\", \"pot\"),\n    (\"pot\", \"on\", \"stove\"),\n    (\"person\", \"pouring\", \"sausages\"),\n    (\"sausages\", \"into\", \"pot\"),\n    (\"person\", \"pouring\", \"sauce\"),\n    (\"sauce\", \"into\", \"pot of sausages\"),\n    (\"sauce\", \"into\", \"pot\"),\n    (\"person\", \"pouring\", \"wine\"),\n    (\"wine\", \"into\", \"pot of sausages\"),\n    (\"wine\", \"into\", \"pot\"),\n    (\"person\", \"pouring\", \"bottle of wine\"),\n    (\"bottle of wine\", \"into\", \"pot of sausages\"),\n    (\"pot\", \"contains\", \"sausages\")\n]"
+   ]
+  },
+  "hWhKdXcqYeU_3_12": {
+   "dataset": "MSVD",
+   "captions": [
+    "a small house with a deck on top of it",
+    "a small house on a deck with a window",
+    "a person standing on the deck of a small house",
+    "a man is standing on the deck of a small house",
+    "a man is standing on the balcony of a small house",
+    "a boy is standing on the deck of a small house",
+    "a young boy is standing on the deck of a small house",
+    "a young man standing on the deck of a small house",
+    "a young boy standing on the deck of a tree house",
+    "a young man standing on the deck of a house",
+    "a young boy is standing on the deck of a house",
+    "a young boy standing on the deck of a house",
+    "a young boy standing on a deck in front of a house",
+    "a young boy standing on a deck in a green shirt",
+    "a boy in a green shirt standing on top of a deck",
+    "a boy in a green shirt standing on a deck",
+    "a young boy standing on the deck of a small house",
+    "a man standing on a deck in front of a house",
+    "a man standing on the deck of a small house",
+    "a man in a green shirt standing on a deck"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 17,
+   "triples": [
+    [
+     "deck",
+     "on top of",
+     "small house"
+    ],
+    [
+     "small house",
+     "with",
+     "window"
+    ],
+    [
+     "person",
+     "standing on",
+     "deck"
+    ],
+    [
+     "deck",
+     "of",
+     "small house"
+    ],
+    [
+     "man",
+     "standing on",
+     "deck"
+    ],
+    [
+     "man",
+     "standing on",
+     "balcony"
+    ],
+    [
+     "balcony",
+     "of",
+     "small house"
+    ],
+    [
+     "boy",
+     "standing on",
+     "deck"
+    ],
+    [
+     "young boy",
+     "standing on",
+     "deck"
+    ],
+    [
+     "young man",
+     "standing on",
+     "deck"
+    ],
+    [
+     "deck",
+     "of",
+     "tree house"
+    ],
+    [
+     "deck",
+     "of",
+     "house"
+    ],
+    [
+     "deck",
+     "in front of",
+     "house"
+    ],
+    [
+     "young boy",
+     "in",
+     "green shirt"
+    ],
+    [
+     "boy",
+     "in",
+     "green shirt"
+    ],
+    [
+     "boy",
+     "standing on top of",
+     "deck"
+    ],
+    [
+     "man",
+     "in",
+     "green shirt"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"deck\", \"on top of\", \"small house\"),\n    (\"small house\", \"with\", \"window\"),\n    (\"person\", \"standing on\", \"deck\"),\n    (\"deck\", \"of\", \"small house\"),\n    (\"man\", \"standing on\", \"deck\"),\n    (\"man\", \"standing on\", \"balcony\"),\n    (\"balcony\", \"of\", \"small house\"),\n    (\"boy\", \"standing on\", \"deck\"),\n    (\"young boy\", \"standing on\", \"deck\"),\n    (\"young man\", \"standing on\", \"deck\"),\n    (\"deck\", \"of\", \"tree house\"),\n    (\"deck\", \"of\", \"house\"),\n    (\"deck\", \"in front of\", \"house\"),\n    (\"young boy\", \"in\", \"green shirt\"),\n    (\"boy\", \"in\", \"green shirt\"),\n    (\"boy\", \"standing on top of\", \"deck\"),\n    (\"man\", \"in\", \"green shirt\")\n]"
+   ]
+  },
+  "hksxtbcS780_7_14": {
+   "dataset": "MSVD",
+   "captions": [
+    "a panda bear is laying on the ground next to a door",
+    "two panda bears laying on the ground next to each other",
+    "two panda bears are rolling around in their zoo enclosure",
+    "two panda bears laying on top of each other",
+    "a panda bear is rolling around on its back",
+    "a panda bear is laying on its back in the zoo",
+    "a panda bear is rolling on its back in a zoo",
+    "a panda bear is laying down on its back",
+    "a panda bear rolling on its back in a zoo enclosure"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 13,
+   "triples": [
+    [
+     "a panda bear",
+     "is laying on",
+     "the ground"
+    ],
+    [
+     "the ground",
+     "next to",
+     "a door"
+    ],
+    [
+     "two panda bears",
+     "are laying on",
+     "the ground"
+    ],
+    [
+     "two panda bears",
+     "are next to",
+     "each other"
+    ],
+    [
+     "two panda bears",
+     "are rolling around in",
+     "their zoo enclosure"
+    ],
+    [
+     "two panda bears",
+     "are laying on top of",
+     "each other"
+    ],
+    [
+     "a panda bear",
+     "is rolling around on",
+     "its back"
+    ],
+    [
+     "a panda bear",
+     "is laying on",
+     "its back"
+    ],
+    [
+     "a panda bear",
+     "is in",
+     "the zoo"
+    ],
+    [
+     "a panda bear",
+     "is rolling on",
+     "its back"
+    ],
+    [
+     "a panda bear",
+     "is in",
+     "a zoo"
+    ],
+    [
+     "a panda bear",
+     "is laying down on",
+     "its back"
+    ],
+    [
+     "a panda bear",
+     "is rolling on its back in",
+     "a zoo enclosure"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a panda bear\", \"is laying on\", \"the ground\"),\n    (\"the ground\", \"next to\", \"a door\"),\n    (\"two panda bears\", \"are laying on\", \"the ground\"),\n    (\"two panda bears\", \"are next to\", \"each other\"),\n    (\"two panda bears\", \"are rolling around in\", \"their zoo enclosure\"),\n    (\"two panda bears\", \"are laying on top of\", \"each other\"),\n    (\"a panda bear\", \"is rolling around on\", \"its back\"),\n    (\"a panda bear\", \"is laying on\", \"its back\"),\n    (\"a panda bear\", \"is in\", \"the zoo\"),\n    (\"a panda bear\", \"is rolling on\", \"its back\"),\n    (\"a panda bear\", \"is in\", \"a zoo\"),\n    (\"a panda bear\", \"is laying down on\", \"its back\"),\n    (\"a panda bear\", \"is rolling on its back in\", \"a zoo enclosure\")\n]"
+   ]
+  },
+  "iarsmqA3dck_19_25": {
+   "dataset": "MSVD",
+   "captions": [
+    "a cheetah running through a green field",
+    "a cheetah running across a grassy field",
+    "an image of a cheetah running through a field",
+    "a blurry image of a cheetah running through the grass",
+    "a cheetah running across a green field",
+    "a cheetah running on a green field",
+    "a cheetah running in a field"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 11,
+   "triples": [
+    [
+     "cheetah",
+     "is running through",
+     "green field"
+    ],
+    [
+     "cheetah",
+     "is running across",
+     "grassy field"
+    ],
+    [
+     "image",
+     "depicts",
+     "cheetah running through a field"
+    ],
+    [
+     "image",
+     "is",
+     "blurry"
+    ],
+    [
+     "cheetah",
+     "is running through",
+     "grass"
+    ],
+    [
+     "cheetah",
+     "is running across",
+     "green field"
+    ],
+    [
+     "cheetah",
+     "is running on",
+     "green field"
+    ],
+    [
+     "cheetah",
+     "is running in",
+     "field"
+    ],
+    [
+     "field",
+     "is",
+     "green"
+    ],
+    [
+     "field",
+     "is",
+     "grassy"
+    ],
+    [
+     "cheetah",
+     "is running through",
+     "field"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"cheetah\", \"is running through\", \"green field\"),\n    (\"cheetah\", \"is running across\", \"grassy field\"),\n    (\"image\", \"depicts\", \"cheetah running through a field\"),\n    (\"image\", \"is\", \"blurry\"),\n    (\"cheetah\", \"is running through\", \"grass\"),\n    (\"cheetah\", \"is running across\", \"green field\"),\n    (\"cheetah\", \"is running on\", \"green field\"),\n    (\"cheetah\", \"is running in\", \"field\"),\n    (\"field\", \"is\", \"green\"),\n    (\"field\", \"is\", \"grassy\"),\n    (\"cheetah\", \"is running through\", \"field\")\n]"
+   ]
+  },
+  "jfrrO5K_vKM_55_65": {
+   "dataset": "MSVD",
+   "captions": [
+    "a man holding a cardboard box in front of a couch",
+    "a person holding a cardboard box in front of a couch",
+    "a man holding a cardboard box on top of a table",
+    "a person is opening a box that has a box inside of it",
+    "a person holding a box with a gun in it",
+    "a person holding a cardboard box with a green box inside",
+    "a person holding a gun in a cardboard box",
+    "a person holding a cardboard box with a gun in it",
+    "a person holding an ak - 47 in a cardboard box"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 14,
+   "triples": [
+    [
+     "man",
+     "holding",
+     "cardboard box"
+    ],
+    [
+     "cardboard box",
+     "in front of",
+     "couch"
+    ],
+    [
+     "person",
+     "holding",
+     "cardboard box"
+    ],
+    [
+     "cardboard box",
+     "on top of",
+     "table"
+    ],
+    [
+     "person",
+     "is opening",
+     "box"
+    ],
+    [
+     "box",
+     "has inside of it",
+     "box"
+    ],
+    [
+     "person",
+     "holding",
+     "box"
+    ],
+    [
+     "box",
+     "with",
+     "gun"
+    ],
+    [
+     "gun",
+     "in",
+     "box"
+    ],
+    [
+     "green box",
+     "inside",
+     "cardboard box"
+    ],
+    [
+     "person",
+     "holding",
+     "gun"
+    ],
+    [
+     "gun",
+     "in",
+     "cardboard box"
+    ],
+    [
+     "person",
+     "holding",
+     "ak - 47"
+    ],
+    [
+     "ak - 47",
+     "in",
+     "cardboard box"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"man\", \"holding\", \"cardboard box\"),\n    (\"cardboard box\", \"in front of\", \"couch\"),\n    (\"person\", \"holding\", \"cardboard box\"),\n    (\"cardboard box\", \"on top of\", \"table\"),\n    (\"person\", \"is opening\", \"box\"),\n    (\"box\", \"has inside of it\", \"box\"),\n    (\"person\", \"holding\", \"box\"),\n    (\"box\", \"with\", \"gun\"),\n    (\"gun\", \"in\", \"box\"),\n    (\"green box\", \"inside\", \"cardboard box\"),\n    (\"person\", \"holding\", \"gun\"),\n    (\"gun\", \"in\", \"cardboard box\"),\n    (\"person\", \"holding\", \"ak - 47\"),\n    (\"ak - 47\", \"in\", \"cardboard box\")\n]"
+   ]
+  },
+  "kKGehSw5ht8_39_45": {
+   "dataset": "MSVD",
+   "captions": [
+    "an image of a hand reaching up to a pyramid",
+    "the legend of zelda ocarina of time hd trailer",
+    "an image of a hand reaching out to a pyramid",
+    "a man with his hand out in front of him",
+    "the walking dead - season 2 hd trailer",
+    "a man with long hair is holding his hand out",
+    "a man with long hair is holding up his hand",
+    "a black screen with a white logo on it",
+    "a black background with an image of a person",
+    "an image of a man in the dark"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 16,
+   "triples": [
+    [
+     "hand",
+     "reaching up to",
+     "pyramid"
+    ],
+    [
+     "image",
+     "depicts",
+     "hand reaching up to a pyramid"
+    ],
+    [
+     "hand",
+     "reaching out to",
+     "pyramid"
+    ],
+    [
+     "image",
+     "depicts",
+     "hand reaching out to a pyramid"
+    ],
+    [
+     "man",
+     "has",
+     "hand"
+    ],
+    [
+     "hand",
+     "in front of",
+     "man"
+    ],
+    [
+     "man",
+     "has",
+     "long hair"
+    ],
+    [
+     "man with long hair",
+     "holding out",
+     "hand"
+    ],
+    [
+     "man with long hair",
+     "holding up",
+     "hand"
+    ],
+    [
+     "screen",
+     "is",
+     "black"
+    ],
+    [
+     "logo",
+     "is",
+     "white"
+    ],
+    [
+     "black screen",
+     "has",
+     "white logo"
+    ],
+    [
+     "background",
+     "is",
+     "black"
+    ],
+    [
+     "black background",
+     "has image of",
+     "person"
+    ],
+    [
+     "man",
+     "in",
+     "the dark"
+    ],
+    [
+     "image",
+     "depicts",
+     "man in the dark"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"hand\", \"reaching up to\", \"pyramid\"),\n    (\"image\", \"depicts\", \"hand reaching up to a pyramid\"),\n    (\"hand\", \"reaching out to\", \"pyramid\"),\n    (\"image\", \"depicts\", \"hand reaching out to a pyramid\"),\n    (\"man\", \"has\", \"hand\"),\n    (\"hand\", \"in front of\", \"man\"),\n    (\"man\", \"has\", \"long hair\"),\n    (\"man with long hair\", \"holding out\", \"hand\"),\n    (\"man with long hair\", \"holding up\", \"hand\"),\n    (\"screen\", \"is\", \"black\"),\n    (\"logo\", \"is\", \"white\"),\n    (\"black screen\", \"has\", \"white logo\"),\n    (\"background\", \"is\", \"black\"),\n    (\"black background\", \"has image of\", \"person\"),\n    (\"man\", \"in\", \"the dark\"),\n    (\"image\", \"depicts\", \"man in the dark\")\n]"
+   ]
+  },
+  "kWLNZzuo3do_24_31": {
+   "dataset": "MSVD",
+   "captions": [
+    "a person using a knife to cut greens on a cutting board",
+    "a person cutting greens with a knife on a cutting board",
+    "a person is chopping greens on a cutting board",
+    "a person using a knife to chop greens on a cutting board",
+    "a person is chopping some greens on a cutting board",
+    "a woman preparing food in a kitchen with a poodle",
+    "a woman in a kitchen with a poodle",
+    "a person holding a piece of paper on top of a wooden table",
+    "a person holding a piece of paper on top of a cutting board",
+    "a person is slicing a piece of cheese with a knife",
+    "a person is slicing an onion with a knife",
+    "a person is cutting a piece of bread with a knife",
+    "a person is using a pink roller on a wooden table",
+    "a person using a knife to cut a piece of cheese"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 22,
+   "triples": [
+    [
+     "person",
+     "using",
+     "knife"
+    ],
+    [
+     "person",
+     "cutting",
+     "greens"
+    ],
+    [
+     "greens",
+     "on",
+     "cutting board"
+    ],
+    [
+     "person",
+     "chopping",
+     "greens"
+    ],
+    [
+     "woman",
+     "preparing",
+     "food"
+    ],
+    [
+     "woman",
+     "in",
+     "kitchen"
+    ],
+    [
+     "woman",
+     "with",
+     "poodle"
+    ],
+    [
+     "person",
+     "holding",
+     "piece of paper"
+    ],
+    [
+     "piece of paper",
+     "on top of",
+     "wooden table"
+    ],
+    [
+     "piece of paper",
+     "on top of",
+     "cutting board"
+    ],
+    [
+     "person",
+     "slicing",
+     "piece of cheese"
+    ],
+    [
+     "person",
+     "slicing",
+     "onion"
+    ],
+    [
+     "person",
+     "cutting",
+     "piece of bread"
+    ],
+    [
+     "person",
+     "using",
+     "pink roller"
+    ],
+    [
+     "pink roller",
+     "on",
+     "wooden table"
+    ],
+    [
+     "person",
+     "cutting",
+     "piece of cheese"
+    ],
+    [
+     "knife",
+     "used to cut",
+     "greens"
+    ],
+    [
+     "knife",
+     "used to slice",
+     "piece of cheese"
+    ],
+    [
+     "knife",
+     "used to slice",
+     "onion"
+    ],
+    [
+     "knife",
+     "used to cut",
+     "piece of bread"
+    ],
+    [
+     "food",
+     "in",
+     "kitchen"
+    ],
+    [
+     "poodle",
+     "in",
+     "kitchen"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"person\", \"using\", \"knife\"),\n    (\"person\", \"cutting\", \"greens\"),\n    (\"greens\", \"on\", \"cutting board\"),\n    (\"person\", \"chopping\", \"greens\"),\n    (\"woman\", \"preparing\", \"food\"),\n    (\"woman\", \"in\", \"kitchen\"),\n    (\"woman\", \"with\", \"poodle\"),\n    (\"person\", \"holding\", \"piece of paper\"),\n    (\"piece of paper\", \"on top of\", \"wooden table\"),\n    (\"piece of paper\", \"on top of\", \"cutting board\"),\n    (\"person\", \"slicing\", \"piece of cheese\"),\n    (\"person\", \"slicing\", \"onion\"),\n    (\"person\", \"cutting\", \"piece of bread\"),\n    (\"person\", \"using\", \"pink roller\"),\n    (\"pink roller\", \"on\", \"wooden table\"),\n    (\"person\", \"cutting\", \"piece of cheese\"),\n    (\"knife\", \"used to cut\", \"greens\"),\n    (\"knife\", \"used to slice\", \"piece of cheese\"),\n    (\"knife\", \"used to slice\", \"onion\"),\n    (\"knife\", \"used to cut\", \"piece of bread\"),\n    (\"food\", \"in\", \"kitchen\"),\n    (\"poodle\", \"in\", \"kitchen\")\n]"
+   ]
+  },
+  "kWLNZzuo3do_56_62": {
+   "dataset": "MSVD",
+   "captions": [
+    "a person holding a container of mushrooms on a cutting board",
+    "mushrooms in a plastic container on a cutting board",
+    "a plastic container filled with mushrooms on a wooden table",
+    "a container filled with mushrooms on a cutting board",
+    "a container filled with mushrooms on a wooden table",
+    "a container filled with chocolate covered mushrooms on a table",
+    "a container filled with roasted mushrooms on a wooden table",
+    "a person pouring water into a container of mushrooms",
+    "a person pouring water into a plastic container",
+    "a person is pouring liquid into a plastic container",
+    "a bowl of dates and a bowl of milk on a cutting board",
+    "a plastic container filled with dates next to a bowl of milk",
+    "a person is putting a bowl into a plastic container",
+    "a person is putting a bowl into a container",
+    "a person is putting a lid on a bowl",
+    "a person is putting a lid on a blue container",
+    "a person is putting a blue liquid into a container",
+    "a person putting a lid on a plastic container",
+    "a person's hands are touching a blue plastic container",
+    "a person holding a blue plastic container on top of a plate",
+    "a cup with a lid on it next to a plate",
+    "a woman standing in a kitchen with a poodle",
+    "a woman preparing food in a kitchen with a poodle"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 30,
+   "triples": [
+    [
+     "person",
+     "holding",
+     "container of mushrooms"
+    ],
+    [
+     "container of mushrooms",
+     "on",
+     "cutting board"
+    ],
+    [
+     "mushrooms",
+     "in",
+     "plastic container"
+    ],
+    [
+     "plastic container",
+     "on",
+     "cutting board"
+    ],
+    [
+     "plastic container",
+     "filled with",
+     "mushrooms"
+    ],
+    [
+     "plastic container",
+     "on",
+     "wooden table"
+    ],
+    [
+     "container",
+     "filled with",
+     "mushrooms"
+    ],
+    [
+     "container",
+     "on",
+     "cutting board"
+    ],
+    [
+     "container",
+     "filled with",
+     "chocolate covered mushrooms"
+    ],
+    [
+     "container",
+     "on",
+     "table"
+    ],
+    [
+     "container",
+     "filled with",
+     "roasted mushrooms"
+    ],
+    [
+     "person",
+     "pouring",
+     "water"
+    ],
+    [
+     "water",
+     "into",
+     "container of mushrooms"
+    ],
+    [
+     "person",
+     "pouring",
+     "liquid"
+    ],
+    [
+     "liquid",
+     "into",
+     "plastic container"
+    ],
+    [
+     "bowl of dates",
+     "on",
+     "cutting board"
+    ],
+    [
+     "bowl of milk",
+     "on",
+     "cutting board"
+    ],
+    [
+     "plastic container",
+     "filled with",
+     "dates"
+    ],
+    [
+     "plastic container",
+     "next to",
+     "bowl of milk"
+    ],
+    [
+     "person",
+     "putting",
+     "bowl"
+    ],
+    [
+     "bowl",
+     "into",
+     "plastic container"
+    ],
+    [
+     "person",
+     "putting lid on",
+     "bowl"
+    ],
+    [
+     "person",
+     "putting lid on",
+     "blue container"
+    ],
+    [
+     "person",
+     "putting",
+     "blue liquid"
+    ],
+    [
+     "blue liquid",
+     "into",
+     "container"
+    ],
+    [
+     "person's hands",
+     "touching",
+     "blue plastic container"
+    ],
+    [
+     "person",
+     "holding",
+     "blue plastic container"
+    ],
+    [
+     "blue plastic container",
+     "on top of",
+     "plate"
+    ],
+    [
+     "cup",
+     "next to",
+     "plate"
+    ],
+    [
+     "woman",
+     "standing in",
+     "kitchen"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"person\", \"holding\", \"container of mushrooms\"),\n    (\"container of mushrooms\", \"on\", \"cutting board\"),\n    (\"mushrooms\", \"in\", \"plastic container\"),\n    (\"plastic container\", \"on\", \"cutting board\"),\n    (\"plastic container\", \"filled with\", \"mushrooms\"),\n    (\"plastic container\", \"on\", \"wooden table\"),\n    (\"container\", \"filled with\", \"mushrooms\"),\n    (\"container\", \"on\", \"cutting board\"),\n    (\"container\", \"filled with\", \"chocolate covered mushrooms\"),\n    (\"container\", \"on\", \"table\"),\n    (\"container\", \"filled with\", \"roasted mushrooms\"),\n    (\"person\", \"pouring\", \"water\"),\n    (\"water\", \"into\", \"container of mushrooms\"),\n    (\"person\", \"pouring\", \"liquid\"),\n    (\"liquid\", \"into\", \"plastic container\"),\n    (\"bowl of dates\", \"on\", \"cutting board\"),\n    (\"bowl of milk\", \"on\", \"cutting board\"),\n    (\"plastic container\", \"filled with\", \"dates\"),\n    (\"plastic container\", \"next to\", \"bowl of milk\"),\n    (\"person\", \"putting\", \"bowl\"),\n    (\"bowl\", \"into\", \"plastic container\"),\n    (\"person\", \"putting lid on\", \"bowl\"),\n    (\"person\", \"putting lid on\", \"blue container\"),\n    (\"person\", \"putting\", \"blue liquid\"),\n    (\"blue liquid\", \"into\", \"container\"),\n    (\"person's hands\", \"touching\", \"blue plastic container\"),\n    (\"person\", \"holding\", \"blue plastic container\"),\n    (\"blue plastic container\", \"on top of\", \"plate\"),\n    (\"cup\", \"next to\", \"plate\"),\n    (\"woman\", \"standing in\", \"kitchen\")\n]"
+   ]
+  },
+  "klFyrnrUSck_25_36": {
+   "dataset": "MSVD",
+   "captions": [
+    "a woman chopping vegetables in a kitchen with a poodle",
+    "a woman in a kitchen cutting up a poodle",
+    "a person cutting a piece of meat with a knife"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 8,
+   "triples": [
+    [
+     "woman",
+     "chopping",
+     "vegetables"
+    ],
+    [
+     "woman",
+     "in",
+     "kitchen"
+    ],
+    [
+     "woman",
+     "with",
+     "poodle"
+    ],
+    [
+     "vegetables",
+     "in",
+     "kitchen"
+    ],
+    [
+     "woman",
+     "cutting up",
+     "poodle"
+    ],
+    [
+     "person",
+     "cutting",
+     "piece of meat"
+    ],
+    [
+     "person",
+     "cutting",
+     "meat"
+    ],
+    [
+     "person",
+     "cutting with",
+     "knife"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"woman\", \"chopping\", \"vegetables\"),\n    (\"woman\", \"in\", \"kitchen\"),\n    (\"woman\", \"with\", \"poodle\"),\n    (\"vegetables\", \"in\", \"kitchen\"),\n    (\"woman\", \"cutting up\", \"poodle\"),\n    (\"person\", \"cutting\", \"piece of meat\"),\n    (\"person\", \"cutting\", \"meat\"),\n    (\"person\", \"cutting with\", \"knife\")\n]"
+   ]
+  },
+  "klFyrnrUSck_63_73": {
+   "dataset": "MSVD",
+   "captions": [
+    "a person is sprinkling flour on a piece of meat",
+    "a person slicing a piece of meat with a knife",
+    "a person slicing a piece of meat on a cutting board",
+    "a person is sprinkling flour on top of a piece of meat",
+    "a person is mixing flour into a bowl of meat",
+    "a person is mixing flour into a bowl on a cutting board",
+    "a person is putting flour on a piece of meat",
+    "a person sprinkling flour on a piece of meat",
+    "a person is mixing flour into a bowl with a spoon",
+    "a person is mixing flour into a bowl with a spatula",
+    "a person using a spatula to make a pie",
+    "a person is sprinkling flour on top of a bowl"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 20,
+   "triples": [
+    [
+     "a person",
+     "is sprinkling",
+     "flour"
+    ],
+    [
+     "a person",
+     "is sprinkling flour on",
+     "a piece of meat"
+    ],
+    [
+     "a person",
+     "is slicing",
+     "a piece of meat"
+    ],
+    [
+     "a person",
+     "is using",
+     "a knife"
+    ],
+    [
+     "a person",
+     "is slicing meat on",
+     "a cutting board"
+    ],
+    [
+     "a piece of meat",
+     "is on",
+     "a cutting board"
+    ],
+    [
+     "flour",
+     "is on top of",
+     "a piece of meat"
+    ],
+    [
+     "a person",
+     "is mixing",
+     "flour"
+    ],
+    [
+     "a person",
+     "is mixing flour into",
+     "a bowl of meat"
+    ],
+    [
+     "a bowl",
+     "is on",
+     "a cutting board"
+    ],
+    [
+     "a person",
+     "is putting",
+     "flour"
+    ],
+    [
+     "a person",
+     "is putting flour on",
+     "a piece of meat"
+    ],
+    [
+     "a person",
+     "is using",
+     "a spoon"
+    ],
+    [
+     "a person",
+     "is mixing flour with",
+     "a spoon"
+    ],
+    [
+     "a person",
+     "is using",
+     "a spatula"
+    ],
+    [
+     "a person",
+     "is mixing flour with",
+     "a spatula"
+    ],
+    [
+     "a person",
+     "is making",
+     "a pie"
+    ],
+    [
+     "a person",
+     "is using a spatula to make",
+     "a pie"
+    ],
+    [
+     "a person",
+     "is sprinkling flour on",
+     "a bowl"
+    ],
+    [
+     "flour",
+     "is on top of",
+     "a bowl"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a person\", \"is sprinkling\", \"flour\"),\n    (\"a person\", \"is sprinkling flour on\", \"a piece of meat\"),\n    (\"a person\", \"is slicing\", \"a piece of meat\"),\n    (\"a person\", \"is using\", \"a knife\"),\n    (\"a person\", \"is slicing meat on\", \"a cutting board\"),\n    (\"a piece of meat\", \"is on\", \"a cutting board\"),\n    (\"flour\", \"is on top of\", \"a piece of meat\"),\n    (\"a person\", \"is mixing\", \"flour\"),\n    (\"a person\", \"is mixing flour into\", \"a bowl of meat\"),\n    (\"a bowl\", \"is on\", \"a cutting board\"),\n    (\"a person\", \"is putting\", \"flour\"),\n    (\"a person\", \"is putting flour on\", \"a piece of meat\"),\n    (\"a person\", \"is using\", \"a spoon\"),\n    (\"a person\", \"is mixing flour with\", \"a spoon\"),\n    (\"a person\", \"is using\", \"a spatula\"),\n    (\"a person\", \"is mixing flour with\", \"a spatula\"),\n    (\"a person\", \"is making\", \"a pie\"),\n    (\"a person\", \"is using a spatula to make\", \"a pie\"),\n    (\"a person\", \"is sprinkling flour on\", \"a bowl\"),\n    (\"flour\", \"is on top of\", \"a bowl\")\n]"
+   ]
+  },
+  "lR8RrUBhCQg_5_15": {
+   "dataset": "MSVD",
+   "captions": [
+    "a man playing a trumpet in a music room",
+    "a man playing a trumpet in a room",
+    "a man playing a trumpet in a classroom"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 7,
+   "triples": [
+    [
+     "a man",
+     "playing",
+     "a trumpet"
+    ],
+    [
+     "a man",
+     "in",
+     "a music room"
+    ],
+    [
+     "a trumpet",
+     "in",
+     "a music room"
+    ],
+    [
+     "a man",
+     "in",
+     "a room"
+    ],
+    [
+     "a trumpet",
+     "in",
+     "a room"
+    ],
+    [
+     "a man",
+     "in",
+     "a classroom"
+    ],
+    [
+     "a trumpet",
+     "in",
+     "a classroom"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a man\", \"playing\", \"a trumpet\"),\n    (\"a man\", \"in\", \"a music room\"),\n    (\"a trumpet\", \"in\", \"a music room\"),\n    (\"a man\", \"in\", \"a room\"),\n    (\"a trumpet\", \"in\", \"a room\"),\n    (\"a man\", \"in\", \"a classroom\"),\n    (\"a trumpet\", \"in\", \"a classroom\")\n]"
+   ]
+  },
+  "lsanQj2yacs_80_85": {
+   "dataset": "MSVD",
+   "captions": [
+    "a girl is standing in front of a parked car",
+    "a little girl is standing in front of a parked car",
+    "a little girl is standing next to a car in the yard",
+    "a young girl is jumping over a car in front of a house",
+    "a woman jumps onto the roof of a car",
+    "a girl standing on top of a car in front of a house",
+    "a woman is standing on top of a car",
+    "a woman is standing on top of a car in front of a house",
+    "a woman standing on top of a car in front of a house",
+    "a girl standing on top of a car in a yard",
+    "a little girl standing on a wooden stairway",
+    "a little girl is standing on a wooden stairway",
+    "a little girl standing on the stairs in a house"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 14,
+   "triples": [
+    [
+     "a girl",
+     "is standing in front of",
+     "a parked car"
+    ],
+    [
+     "a little girl",
+     "is standing in front of",
+     "a parked car"
+    ],
+    [
+     "a little girl",
+     "is standing next to",
+     "a car"
+    ],
+    [
+     "a car",
+     "is in",
+     "the yard"
+    ],
+    [
+     "a young girl",
+     "is jumping over",
+     "a car"
+    ],
+    [
+     "a car",
+     "is in front of",
+     "a house"
+    ],
+    [
+     "a woman",
+     "jumps onto",
+     "the roof of a car"
+    ],
+    [
+     "a girl",
+     "is standing on top of",
+     "a car"
+    ],
+    [
+     "a woman",
+     "is standing on top of",
+     "a car"
+    ],
+    [
+     "a woman",
+     "is standing in front of",
+     "a house"
+    ],
+    [
+     "a girl",
+     "is in",
+     "a yard"
+    ],
+    [
+     "a little girl",
+     "is standing on",
+     "a wooden stairway"
+    ],
+    [
+     "a little girl",
+     "is standing on",
+     "the stairs"
+    ],
+    [
+     "the stairs",
+     "are in",
+     "a house"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a girl\", \"is standing in front of\", \"a parked car\"),\n    (\"a little girl\", \"is standing in front of\", \"a parked car\"),\n    (\"a little girl\", \"is standing next to\", \"a car\"),\n    (\"a car\", \"is in\", \"the yard\"),\n    (\"a young girl\", \"is jumping over\", \"a car\"),\n    (\"a car\", \"is in front of\", \"a house\"),\n    (\"a woman\", \"jumps onto\", \"the roof of a car\"),\n    (\"a girl\", \"is standing on top of\", \"a car\"),\n    (\"a woman\", \"is standing on top of\", \"a car\"),\n    (\"a woman\", \"is standing in front of\", \"a house\"),\n    (\"a girl\", \"is in\", \"a yard\"),\n    (\"a little girl\", \"is standing on\", \"a wooden stairway\"),\n    (\"a little girl\", \"is standing on\", \"the stairs\"),\n    (\"the stairs\", \"are in\", \"a house\")\n]"
+   ]
+  },
+  "lvFYUmDSOvU_34_38": {
+   "dataset": "MSVD",
+   "captions": [
+    "a black horse is laying down in the grass",
+    "a black horse laying down in a grassy field",
+    "a black horse is laying down in a field",
+    "a black horse is laying down in a grassy field",
+    "a black horse is running in a grassy field",
+    "a black horse is standing in a grassy field",
+    "horses grazing in a field under a rainbow"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 9,
+   "triples": [
+    [
+     "a black horse",
+     "is laying down in",
+     "the grass"
+    ],
+    [
+     "a black horse",
+     "laying down in",
+     "a grassy field"
+    ],
+    [
+     "a black horse",
+     "is laying down in",
+     "a field"
+    ],
+    [
+     "a black horse",
+     "is laying down in",
+     "a grassy field"
+    ],
+    [
+     "a black horse",
+     "is running in",
+     "a grassy field"
+    ],
+    [
+     "a black horse",
+     "is standing in",
+     "a grassy field"
+    ],
+    [
+     "horses",
+     "grazing in",
+     "a field"
+    ],
+    [
+     "horses",
+     "under",
+     "a rainbow"
+    ],
+    [
+     "a field",
+     "under",
+     "a rainbow"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a black horse\", \"is laying down in\", \"the grass\"),\n    (\"a black horse\", \"laying down in\", \"a grassy field\"),\n    (\"a black horse\", \"is laying down in\", \"a field\"),\n    (\"a black horse\", \"is laying down in\", \"a grassy field\"),\n    (\"a black horse\", \"is running in\", \"a grassy field\"),\n    (\"a black horse\", \"is standing in\", \"a grassy field\"),\n    (\"horses\", \"grazing in\", \"a field\"),\n    (\"horses\", \"under\", \"a rainbow\"),\n    (\"a field\", \"under\", \"a rainbow\")\n]"
+   ]
+  },
+  "mF6ijhSrbBQ_32_40": {
+   "dataset": "MSVD",
+   "captions": [
+    "a brown otter walking in the snow",
+    "a brown otter is standing in the snow",
+    "a brown otter is walking across the snow",
+    "a brown otter laying down in the snow",
+    "an otter is laying down in the snow",
+    "a brown otter laying in the snow",
+    "a brown otter is laying down in the snow",
+    "a blurry image of an otter running in the snow",
+    "a brown otter is laying in the snow",
+    "an otter is walking in the snow",
+    "a brown otter is walking in the snow"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 13,
+   "triples": [
+    [
+     "a brown otter",
+     "walking in",
+     "the snow"
+    ],
+    [
+     "a brown otter",
+     "is standing in",
+     "the snow"
+    ],
+    [
+     "a brown otter",
+     "is walking across",
+     "the snow"
+    ],
+    [
+     "a brown otter",
+     "laying down in",
+     "the snow"
+    ],
+    [
+     "an otter",
+     "is laying down in",
+     "the snow"
+    ],
+    [
+     "a brown otter",
+     "laying in",
+     "the snow"
+    ],
+    [
+     "a brown otter",
+     "is laying down in",
+     "the snow"
+    ],
+    [
+     "an otter",
+     "running in",
+     "the snow"
+    ],
+    [
+     "a brown otter",
+     "is laying in",
+     "the snow"
+    ],
+    [
+     "an otter",
+     "is walking in",
+     "the snow"
+    ],
+    [
+     "a brown otter",
+     "is walking in",
+     "the snow"
+    ],
+    [
+     "otter",
+     "has color",
+     "brown"
+    ],
+    [
+     "otter",
+     "is in",
+     "snow"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a brown otter\", \"walking in\", \"the snow\"),\n    (\"a brown otter\", \"is standing in\", \"the snow\"),\n    (\"a brown otter\", \"is walking across\", \"the snow\"),\n    (\"a brown otter\", \"laying down in\", \"the snow\"),\n    (\"an otter\", \"is laying down in\", \"the snow\"),\n    (\"a brown otter\", \"laying in\", \"the snow\"),\n    (\"a brown otter\", \"is laying down in\", \"the snow\"),\n    (\"an otter\", \"running in\", \"the snow\"),\n    (\"a brown otter\", \"is laying in\", \"the snow\"),\n    (\"an otter\", \"is walking in\", \"the snow\"),\n    (\"a brown otter\", \"is walking in\", \"the snow\"),\n    (\"otter\", \"has color\", \"brown\"),\n    (\"otter\", \"is in\", \"snow\")\n]"
+   ]
+  },
+  "nZSFn51l3hc_480_485": {
+   "dataset": "MSVD",
+   "captions": [
+    "a person slicing a piece of meat on a cutting board",
+    "a person cutting raw meat on a cutting board",
+    "a person cutting a piece of meat on a cutting board"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 5,
+   "triples": [
+    [
+     "a person",
+     "slicing",
+     "a piece of meat"
+    ],
+    [
+     "a piece of meat",
+     "on",
+     "a cutting board"
+    ],
+    [
+     "a person",
+     "cutting",
+     "raw meat"
+    ],
+    [
+     "raw meat",
+     "on",
+     "a cutting board"
+    ],
+    [
+     "a person",
+     "cutting",
+     "a piece of meat"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a person\", \"slicing\", \"a piece of meat\"),\n    (\"a piece of meat\", \"on\", \"a cutting board\"),\n    (\"a person\", \"cutting\", \"raw meat\"),\n    (\"raw meat\", \"on\", \"a cutting board\"),\n    (\"a person\", \"cutting\", \"a piece of meat\")\n]"
+   ]
+  },
+  "video7145": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "bbc news bbc news bbc news bbc news bbc news bbc news",
+    "a woman in glasses on a bbc tv show",
+    "a woman with glasses on a bbc tv show",
+    "a woman in glasses on bbc news",
+    "james robinson on bbc news"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 4,
+   "triples": [
+    [
+     "a woman",
+     "wearing",
+     "glasses"
+    ],
+    [
+     "a woman",
+     "on",
+     "a bbc tv show"
+    ],
+    [
+     "a woman",
+     "on",
+     "bbc news"
+    ],
+    [
+     "james robinson",
+     "on",
+     "bbc news"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a woman\", \"wearing\", \"glasses\"),\n    (\"a woman\", \"on\", \"a bbc tv show\"),\n    (\"a woman\", \"on\", \"bbc news\"),\n    (\"james robinson\", \"on\", \"bbc news\")\n]"
+   ]
+  },
+  "video7247": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "scotland vs england vs scotland vs scotland v",
+    "scotland vs australia - scotland vs australia - scotland vs",
+    "scotland vs new zealand - scotland vs new zealand -",
+    "a rugby game is being played on a field",
+    "a group of rugby players are playing on a field",
+    "scotland vs scotland vs scotland vs scotland ",
+    "a game of rugby is being played on a field",
+    "a rugby player running with the ball on the field",
+    "a rugby player running with the ball on a field"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 10,
+   "triples": [
+    [
+     "scotland",
+     "vs",
+     "england"
+    ],
+    [
+     "scotland",
+     "vs",
+     "australia"
+    ],
+    [
+     "scotland",
+     "vs",
+     "new zealand"
+    ],
+    [
+     "a rugby game",
+     "is being played on",
+     "a field"
+    ],
+    [
+     "a group of rugby players",
+     "are playing on",
+     "a field"
+    ],
+    [
+     "a game of rugby",
+     "is being played on",
+     "a field"
+    ],
+    [
+     "a rugby player",
+     "running with",
+     "the ball"
+    ],
+    [
+     "a rugby player",
+     "running on",
+     "the field"
+    ],
+    [
+     "a rugby player",
+     "running on",
+     "a field"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"scotland\", \"vs\", \"england\"),\n    (\"scotland\", \"vs\", \"australia\"),\n    (\"scotland\", \"vs\", \"new zealand\"),\n    (\"a rugby game\", \"is being played on\", \"a field\"),\n    (\"a group of rugby players\", \"are playing on\", \"a field\"),\n    (\"a game of rugby\", \"is being played on\", \"a field\"),\n    (\"a rugby player\", \"running with\", \"the ball\"),\n    (\"a rugby player\", \"running on\", \"the field\"),\n    (\"a rugby player\", \"running with\", \"the ball\"),\n    (\"a rugby player\", \"running on\", \"a field\")\n]"
+   ]
+  },
+  "video7252": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "a man in a suit and tie speaking at a bbc event",
+    "a bbc news tv screen with a man in a suit",
+    "a bbc news tv screen with a man on it",
+    "a bbc news tv screen with a man in a suit and tie",
+    "a man in a suit on bbc news",
+    "a man in a suit on a tv news show",
+    "a man in a suit and tie on bbc news",
+    "a man in a suit and tie on a tv screen",
+    "bbc - charlie hebdo - charlie hebdo - bbc",
+    "a bbc news tv show with a man in a suit",
+    "bbc news - charlie hebdo - charlie hebdo bbc news",
+    "bbc news - charlie hebdo - je suis charlie hebdo",
+    "a bbc news anchor on a tv screen"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 12,
+   "triples": [
+    [
+     "man",
+     "wearing",
+     "suit"
+    ],
+    [
+     "man",
+     "wearing",
+     "tie"
+    ],
+    [
+     "man",
+     "speaking at",
+     "bbc event"
+    ],
+    [
+     "bbc news tv screen",
+     "displays",
+     "man"
+    ],
+    [
+     "man",
+     "on",
+     "bbc news"
+    ],
+    [
+     "man",
+     "on",
+     "tv news show"
+    ],
+    [
+     "man",
+     "on",
+     "tv screen"
+    ],
+    [
+     "bbc news tv show",
+     "features",
+     "man"
+    ],
+    [
+     "bbc news",
+     "associated with",
+     "charlie hebdo"
+    ],
+    [
+     "charlie hebdo",
+     "associated with",
+     "bbc"
+    ],
+    [
+     "bbc news",
+     "displays text",
+     "je suis charlie hebdo"
+    ],
+    [
+     "bbc news anchor",
+     "on",
+     "tv screen"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"man\", \"wearing\", \"suit\"),\n    (\"man\", \"wearing\", \"tie\"),\n    (\"man\", \"speaking at\", \"bbc event\"),\n    (\"bbc news tv screen\", \"displays\", \"man\"),\n    (\"man\", \"on\", \"bbc news\"),\n    (\"man\", \"on\", \"tv news show\"),\n    (\"man\", \"on\", \"tv screen\"),\n    (\"bbc news tv show\", \"features\", \"man\"),\n    (\"bbc news\", \"associated with\", \"charlie hebdo\"),\n    (\"charlie hebdo\", \"associated with\", \"bbc\"),\n    (\"bbc news\", \"displays text\", \"je suis charlie hebdo\"),\n    (\"bbc news anchor\", \"on\", \"tv screen\")\n]"
+   ]
+  },
+  "video7312": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "a woman is running on a track in the sand",
+    "a man is standing on a track in the sand",
+    "a young girl is running on a track",
+    "a girl is running on a track in a pink shirt",
+    "a woman is running on a track in a pink shirt",
+    "a woman running on a track in a pink shirt",
+    "a woman in pink shirt running on a track",
+    "a young girl running on a track in a pink shirt",
+    "a girl running on a track in a pink shirt",
+    "a woman in pink shirt is jumping on a track",
+    "a girl in a pink shirt is doing a long jump",
+    "a young girl laying on the ground in the middle of a track",
+    "a girl is sitting on the ground in the middle of a track",
+    "a little girl sitting on the ground in a track",
+    "a young girl sitting on the ground in a track"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 15,
+   "triples": [
+    [
+     "woman",
+     "running on",
+     "track"
+    ],
+    [
+     "track",
+     "in",
+     "sand"
+    ],
+    [
+     "man",
+     "standing on",
+     "track"
+    ],
+    [
+     "young girl",
+     "running on",
+     "track"
+    ],
+    [
+     "girl",
+     "running on",
+     "track"
+    ],
+    [
+     "girl",
+     "wearing",
+     "pink shirt"
+    ],
+    [
+     "woman",
+     "wearing",
+     "pink shirt"
+    ],
+    [
+     "young girl",
+     "wearing",
+     "pink shirt"
+    ],
+    [
+     "woman",
+     "jumping on",
+     "track"
+    ],
+    [
+     "girl",
+     "doing",
+     "long jump"
+    ],
+    [
+     "young girl",
+     "laying on",
+     "ground"
+    ],
+    [
+     "ground",
+     "in middle of",
+     "track"
+    ],
+    [
+     "girl",
+     "sitting on",
+     "ground"
+    ],
+    [
+     "little girl",
+     "sitting on",
+     "ground"
+    ],
+    [
+     "young girl",
+     "sitting on",
+     "ground"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"woman\", \"running on\", \"track\"),\n    (\"track\", \"in\", \"sand\"),\n    (\"man\", \"standing on\", \"track\"),\n    (\"young girl\", \"running on\", \"track\"),\n    (\"girl\", \"running on\", \"track\"),\n    (\"girl\", \"wearing\", \"pink shirt\"),\n    (\"woman\", \"wearing\", \"pink shirt\"),\n    (\"young girl\", \"wearing\", \"pink shirt\"),\n    (\"woman\", \"jumping on\", \"track\"),\n    (\"girl\", \"doing\", \"long jump\"),\n    (\"young girl\", \"laying on\", \"ground\"),\n    (\"ground\", \"in middle of\", \"track\"),\n    (\"girl\", \"sitting on\", \"ground\"),\n    (\"little girl\", \"sitting on\", \"ground\"),\n    (\"young girl\", \"sitting on\", \"ground\")\n]"
+   ]
+  },
+  "video7330": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "a close up of a white plate with food on it",
+    "a plate of food on a table with sauce on it",
+    "a plate of food on a table with sauces and condiments",
+    "boo kalong yam thailand",
+    "boo karong yam thailand",
+    "boo karong yam yam thailand",
+    "boo kang yam thailand         ",
+    "boo kang yam thailand",
+    "a plate of fish and vegetables on a table",
+    "a plate of food on a table with a fork and spoon",
+    "a plate of food is being served with chopsticks"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 15,
+   "triples": [
+    [
+     "food",
+     "on",
+     "white plate"
+    ],
+    [
+     "white plate",
+     "has",
+     "food"
+    ],
+    [
+     "plate of food",
+     "on",
+     "table"
+    ],
+    [
+     "sauce",
+     "on",
+     "plate of food"
+    ],
+    [
+     "sauces",
+     "with",
+     "plate of food"
+    ],
+    [
+     "condiments",
+     "with",
+     "plate of food"
+    ],
+    [
+     "boo kalong yam",
+     "from",
+     "thailand"
+    ],
+    [
+     "boo karong yam",
+     "from",
+     "thailand"
+    ],
+    [
+     "boo kang yam",
+     "from",
+     "thailand"
+    ],
+    [
+     "plate",
+     "has",
+     "fish"
+    ],
+    [
+     "plate",
+     "has",
+     "vegetables"
+    ],
+    [
+     "plate of fish and vegetables",
+     "on",
+     "table"
+    ],
+    [
+     "plate of food",
+     "with",
+     "fork"
+    ],
+    [
+     "plate of food",
+     "with",
+     "spoon"
+    ],
+    [
+     "plate of food",
+     "served with",
+     "chopsticks"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"food\", \"on\", \"white plate\"),\n    (\"white plate\", \"has\", \"food\"),\n    (\"plate of food\", \"on\", \"table\"),\n    (\"sauce\", \"on\", \"plate of food\"),\n    (\"sauces\", \"with\", \"plate of food\"),\n    (\"condiments\", \"with\", \"plate of food\"),\n    (\"boo kalong yam\", \"from\", \"thailand\"),\n    (\"boo karong yam\", \"from\", \"thailand\"),\n    (\"boo kang yam\", \"from\", \"thailand\"),\n    (\"plate\", \"has\", \"fish\"),\n    (\"plate\", \"has\", \"vegetables\"),\n    (\"plate of fish and vegetables\", \"on\", \"table\"),\n    (\"plate of food\", \"with\", \"fork\"),\n    (\"plate of food\", \"with\", \"spoon\"),\n    (\"plate of food\", \"served with\", \"chopsticks\")\n]"
+   ]
+  },
+  "video7365": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "a cartoon image of a man with a mustache in front of a cafe",
+    "a cartoon character is sitting at a table in front of a cafe",
+    "a cartoon character is standing in front of a cafe",
+    "a cartoon character reading a newspaper in a cafe",
+    "a cartoon character sitting at a table in a restaurant",
+    "a man and woman sitting at a table in a restaurant",
+    "a cartoon image of an old man and woman in a restaurant",
+    "a cartoon image of an old man and woman sitting at a table",
+    "a cartoon image of a man and woman sitting at a table",
+    "an animated couple sitting at a table in a restaurant",
+    "a cartoon man and woman sitting at a table",
+    "an animated man and woman sitting at a table",
+    "a cartoon man and woman sitting at a table in a restaurant",
+    "an animated couple sitting at a table in a cafe",
+    "a cartoon couple sitting at a table in a restaurant",
+    "a woman is standing in front of a restaurant"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 24,
+   "triples": [
+    [
+     "man",
+     "has",
+     "mustache"
+    ],
+    [
+     "man",
+     "in front of",
+     "cafe"
+    ],
+    [
+     "cartoon character",
+     "sitting at",
+     "table"
+    ],
+    [
+     "cartoon character",
+     "in front of",
+     "cafe"
+    ],
+    [
+     "cartoon character",
+     "standing in front of",
+     "cafe"
+    ],
+    [
+     "cartoon character",
+     "reading",
+     "newspaper"
+    ],
+    [
+     "cartoon character",
+     "in",
+     "cafe"
+    ],
+    [
+     "cartoon character",
+     "in",
+     "restaurant"
+    ],
+    [
+     "man",
+     "sitting at",
+     "table"
+    ],
+    [
+     "woman",
+     "sitting at",
+     "table"
+    ],
+    [
+     "table",
+     "in",
+     "restaurant"
+    ],
+    [
+     "old man",
+     "in",
+     "restaurant"
+    ],
+    [
+     "woman",
+     "in",
+     "restaurant"
+    ],
+    [
+     "old man",
+     "sitting at",
+     "table"
+    ],
+    [
+     "animated couple",
+     "sitting at",
+     "table"
+    ],
+    [
+     "animated couple",
+     "in",
+     "restaurant"
+    ],
+    [
+     "cartoon man",
+     "sitting at",
+     "table"
+    ],
+    [
+     "cartoon woman",
+     "sitting at",
+     "table"
+    ],
+    [
+     "animated man",
+     "sitting at",
+     "table"
+    ],
+    [
+     "animated woman",
+     "sitting at",
+     "table"
+    ],
+    [
+     "table",
+     "in",
+     "cafe"
+    ],
+    [
+     "cartoon couple",
+     "sitting at",
+     "table"
+    ],
+    [
+     "cartoon couple",
+     "in",
+     "restaurant"
+    ],
+    [
+     "woman",
+     "standing in front of",
+     "restaurant"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"man\", \"has\", \"mustache\"),\n    (\"man\", \"in front of\", \"cafe\"),\n    (\"cartoon character\", \"sitting at\", \"table\"),\n    (\"cartoon character\", \"in front of\", \"cafe\"),\n    (\"cartoon character\", \"standing in front of\", \"cafe\"),\n    (\"cartoon character\", \"reading\", \"newspaper\"),\n    (\"cartoon character\", \"in\", \"cafe\"),\n    (\"cartoon character\", \"in\", \"restaurant\"),\n    (\"man\", \"sitting at\", \"table\"),\n    (\"woman\", \"sitting at\", \"table\"),\n    (\"table\", \"in\", \"restaurant\"),\n    (\"old man\", \"in\", \"restaurant\"),\n    (\"woman\", \"in\", \"restaurant\"),\n    (\"old man\", \"sitting at\", \"table\"),\n    (\"animated couple\", \"sitting at\", \"table\"),\n    (\"animated couple\", \"in\", \"restaurant\"),\n    (\"cartoon man\", \"sitting at\", \"table\"),\n    (\"cartoon woman\", \"sitting at\", \"table\"),\n    (\"animated man\", \"sitting at\", \"table\"),\n    (\"animated woman\", \"sitting at\", \"table\"),\n    (\"table\", \"in\", \"cafe\"),\n    (\"cartoon couple\", \"sitting at\", \"table\"),\n    (\"cartoon couple\", \"in\", \"restaurant\"),\n    (\"woman\", \"standing in front of\", \"restaurant\")\n]"
+   ]
+  },
+  "video7375": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "a man sitting at a table with a piggy bank",
+    "a black and white photo of a man talking",
+    "a man wearing a hat is talking to the camera",
+    "a black and white photo of a man with his hands up",
+    "a black and white photo of a man wearing a hat",
+    "a black and white image of a man wearing a hat",
+    "a man in a black and white shirt and hat",
+    "a black and white photo of a man with his fist up",
+    "a black and white photo of a man with his hands out",
+    "a black and white photo of a man pointing at something",
+    "two men sitting on a couch in a black and white photo"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 18,
+   "triples": [
+    [
+     "man",
+     "sitting at",
+     "table"
+    ],
+    [
+     "table",
+     "with",
+     "piggy bank"
+    ],
+    [
+     "photo",
+     "is",
+     "black and white"
+    ],
+    [
+     "photo",
+     "of",
+     "man talking"
+    ],
+    [
+     "man",
+     "wearing",
+     "hat"
+    ],
+    [
+     "man",
+     "talking to",
+     "camera"
+    ],
+    [
+     "photo",
+     "of",
+     "man"
+    ],
+    [
+     "man",
+     "with",
+     "hands up"
+    ],
+    [
+     "image",
+     "is",
+     "black and white"
+    ],
+    [
+     "image",
+     "of",
+     "man"
+    ],
+    [
+     "man",
+     "in",
+     "black and white shirt"
+    ],
+    [
+     "man",
+     "in",
+     "hat"
+    ],
+    [
+     "man",
+     "with",
+     "fist up"
+    ],
+    [
+     "man",
+     "with",
+     "hands out"
+    ],
+    [
+     "man",
+     "pointing at",
+     "something"
+    ],
+    [
+     "two men",
+     "sitting on",
+     "couch"
+    ],
+    [
+     "couch",
+     "in",
+     "black and white photo"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"man\", \"sitting at\", \"table\"),\n    (\"table\", \"with\", \"piggy bank\"),\n    (\"photo\", \"is\", \"black and white\"),\n    (\"photo\", \"of\", \"man talking\"),\n    (\"man\", \"wearing\", \"hat\"),\n    (\"man\", \"talking to\", \"camera\"),\n    (\"photo\", \"of\", \"man\"),\n    (\"man\", \"with\", \"hands up\"),\n    (\"man\", \"wearing\", \"hat\"),\n    (\"image\", \"is\", \"black and white\"),\n    (\"image\", \"of\", \"man\"),\n    (\"man\", \"in\", \"black and white shirt\"),\n    (\"man\", \"in\", \"hat\"),\n    (\"man\", \"with\", \"fist up\"),\n    (\"man\", \"with\", \"hands out\"),\n    (\"man\", \"pointing at\", \"something\"),\n    (\"two men\", \"sitting on\", \"couch\"),\n    (\"couch\", \"in\", \"black and white photo\")\n]"
+   ]
+  },
+  "video7472": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "a young boy holding a microphone in front of a microphone",
+    "the voice of the philippines philippines philippines philippines philippines ",
+    "the voice of the philippines, a woman is sitting in front of a red chair",
+    "a woman is sitting on a red chair at the voice of the philippines",
+    "the voice of the philippines, a woman is sitting on a red chair",
+    "the voice of the philippines",
+    "a young boy is standing on stage with a microphone",
+    "a young boy in a red jacket is holding a microphone",
+    "a young boy singing on the voice philippines",
+    "a man in a brown shirt is talking on the voice of philippines",
+    "the voice of philippines - adrian santos - adrian santos",
+    "the voice of philippines, a man in a brown shirt",
+    "a young boy in a pink shirt on the voice",
+    "a young boy singing on the voice of the philippines",
+    "a young boy in a pink jacket on the voice",
+    "a young boy in a pink jacket on the voice of the philippines",
+    "a young boy in a pink shirt on the voice of the philippines",
+    "a young boy singing on the voice"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 18,
+   "triples": [
+    [
+     "a young boy",
+     "holding",
+     "a microphone"
+    ],
+    [
+     "a young boy",
+     "in front of",
+     "a microphone"
+    ],
+    [
+     "a woman",
+     "sitting in front of",
+     "a red chair"
+    ],
+    [
+     "a woman",
+     "sitting on",
+     "a red chair"
+    ],
+    [
+     "a woman",
+     "at",
+     "the voice of the philippines"
+    ],
+    [
+     "a young boy",
+     "standing on",
+     "stage"
+    ],
+    [
+     "a young boy",
+     "with",
+     "a microphone"
+    ],
+    [
+     "a young boy",
+     "wearing",
+     "a red jacket"
+    ],
+    [
+     "a young boy",
+     "singing on",
+     "the voice philippines"
+    ],
+    [
+     "a man",
+     "wearing",
+     "a brown shirt"
+    ],
+    [
+     "a man",
+     "talking on",
+     "the voice of philippines"
+    ],
+    [
+     "adrian santos",
+     "on",
+     "the voice of philippines"
+    ],
+    [
+     "a young boy",
+     "wearing",
+     "a pink shirt"
+    ],
+    [
+     "a young boy",
+     "on",
+     "the voice"
+    ],
+    [
+     "a young boy",
+     "singing on",
+     "the voice of the philippines"
+    ],
+    [
+     "a young boy",
+     "wearing",
+     "a pink jacket"
+    ],
+    [
+     "a young boy",
+     "on",
+     "the voice of the philippines"
+    ],
+    [
+     "a young boy",
+     "singing on",
+     "the voice"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a young boy\", \"holding\", \"a microphone\"),\n    (\"a young boy\", \"in front of\", \"a microphone\"),\n    (\"a woman\", \"sitting in front of\", \"a red chair\"),\n    (\"a woman\", \"sitting on\", \"a red chair\"),\n    (\"a woman\", \"at\", \"the voice of the philippines\"),\n    (\"a young boy\", \"standing on\", \"stage\"),\n    (\"a young boy\", \"with\", \"a microphone\"),\n    (\"a young boy\", \"wearing\", \"a red jacket\"),\n    (\"a young boy\", \"singing on\", \"the voice philippines\"),\n    (\"a man\", \"wearing\", \"a brown shirt\"),\n    (\"a man\", \"talking on\", \"the voice of philippines\"),\n    (\"adrian santos\", \"on\", \"the voice of philippines\"),\n    (\"a young boy\", \"wearing\", \"a pink shirt\"),\n    (\"a young boy\", \"on\", \"the voice\"),\n    (\"a young boy\", \"singing on\", \"the voice of the philippines\"),\n    (\"a young boy\", \"wearing\", \"a pink jacket\"),\n    (\"a young boy\", \"on\", \"the voice of the philippines\"),\n    (\"a young boy\", \"singing on\", \"the voice\")\n]"
+   ]
+  },
+  "video7552": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "a screenshot of a game with a green hill",
+    "a screenshot of a game with a green hill in the background",
+    "a screenshot of a green car on a green hill",
+    "a screenshot of a green hill with a car on it",
+    "a screenshot of a minecraft game",
+    "a screenshot of a green hill in a video game",
+    "a screenshot of a game with a green screen",
+    "a screenshot of a game in a green field",
+    "a screenshot of a game with a man riding a horse",
+    "a screenshot of a game with a man riding a bike",
+    "a screenshot of a person riding a bike",
+    "a screenshot of a game with a green field",
+    "a screenshot of a person riding a bike in front of an orange sky",
+    "a screenshot of a game with a man in a hat",
+    "a screenshot of a character in a video game",
+    "a screenshot of a game with a character in front of a building",
+    "a screenshot of a character in a game"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 18,
+   "triples": [
+    [
+     "screenshot",
+     "of",
+     "game"
+    ],
+    [
+     "game",
+     "with",
+     "green hill"
+    ],
+    [
+     "green hill",
+     "in",
+     "background"
+    ],
+    [
+     "green car",
+     "on",
+     "green hill"
+    ],
+    [
+     "car",
+     "on",
+     "green hill"
+    ],
+    [
+     "screenshot",
+     "of",
+     "minecraft game"
+    ],
+    [
+     "green hill",
+     "in",
+     "video game"
+    ],
+    [
+     "game",
+     "with",
+     "green screen"
+    ],
+    [
+     "game",
+     "in",
+     "green field"
+    ],
+    [
+     "man",
+     "riding",
+     "horse"
+    ],
+    [
+     "man",
+     "riding",
+     "bike"
+    ],
+    [
+     "person",
+     "riding",
+     "bike"
+    ],
+    [
+     "game",
+     "with",
+     "green field"
+    ],
+    [
+     "person riding bike",
+     "in front of",
+     "orange sky"
+    ],
+    [
+     "man",
+     "in",
+     "hat"
+    ],
+    [
+     "character",
+     "in",
+     "video game"
+    ],
+    [
+     "character",
+     "in front of",
+     "building"
+    ],
+    [
+     "character",
+     "in",
+     "game"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"screenshot\", \"of\", \"game\"),\n    (\"game\", \"with\", \"green hill\"),\n    (\"green hill\", \"in\", \"background\"),\n    (\"green car\", \"on\", \"green hill\"),\n    (\"car\", \"on\", \"green hill\"),\n    (\"screenshot\", \"of\", \"minecraft game\"),\n    (\"green hill\", \"in\", \"video game\"),\n    (\"game\", \"with\", \"green screen\"),\n    (\"game\", \"in\", \"green field\"),\n    (\"man\", \"riding\", \"horse\"),\n    (\"man\", \"riding\", \"bike\"),\n    (\"person\", \"riding\", \"bike\"),\n    (\"game\", \"with\", \"green field\"),\n    (\"person riding bike\", \"in front of\", \"orange sky\"),\n    (\"man\", \"in\", \"hat\"),\n    (\"character\", \"in\", \"video game\"),\n    (\"character\", \"in front of\", \"building\"),\n    (\"character\", \"in\", \"game\")\n]"
+   ]
+  },
+  "video7632": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "a man in a white shirt standing in an office",
+    "a house with two windows and a dark sky",
+    "a person walking down a path in the dark",
+    "the silhouette of a person walking down a street at night",
+    "the silhouette of a person walking down a path at night",
+    "a person walking down a path in front of a brick building",
+    "a person is walking down a dark path in front of a brick building",
+    "a person walking down a dark path in front of a brick building",
+    "a man is walking down a dark path in front of a red brick building",
+    "a man is walking down a path at night",
+    "a man is walking down a dark path in front of a brick building",
+    "an old mansion with dark clouds in the sky",
+    "a mansion with a dark sky in front of it",
+    "a dark and stormy night in front of a mansion"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 22,
+   "triples": [
+    [
+     "a man",
+     "wearing",
+     "a white shirt"
+    ],
+    [
+     "a man",
+     "standing in",
+     "an office"
+    ],
+    [
+     "a house",
+     "has",
+     "two windows"
+    ],
+    [
+     "a house",
+     "under",
+     "a dark sky"
+    ],
+    [
+     "a person",
+     "walking down",
+     "a path"
+    ],
+    [
+     "a person",
+     "walking in",
+     "the dark"
+    ],
+    [
+     "the silhouette of a person",
+     "walking down",
+     "a street"
+    ],
+    [
+     "the silhouette of a person",
+     "walking at",
+     "night"
+    ],
+    [
+     "the silhouette of a person",
+     "walking down",
+     "a path"
+    ],
+    [
+     "a path",
+     "in front of",
+     "a brick building"
+    ],
+    [
+     "a person",
+     "is walking down",
+     "a dark path"
+    ],
+    [
+     "a dark path",
+     "in front of",
+     "a brick building"
+    ],
+    [
+     "a man",
+     "is walking down",
+     "a dark path"
+    ],
+    [
+     "a dark path",
+     "in front of",
+     "a red brick building"
+    ],
+    [
+     "a man",
+     "is walking down",
+     "a path"
+    ],
+    [
+     "a man",
+     "walking at",
+     "night"
+    ],
+    [
+     "an old mansion",
+     "has",
+     "dark clouds in the sky"
+    ],
+    [
+     "dark clouds",
+     "in",
+     "the sky"
+    ],
+    [
+     "a mansion",
+     "with",
+     "a dark sky"
+    ],
+    [
+     "a dark sky",
+     "in front of",
+     "a mansion"
+    ],
+    [
+     "a dark and stormy night",
+     "in front of",
+     "a mansion"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a man\", \"wearing\", \"a white shirt\"),\n    (\"a man\", \"standing in\", \"an office\"),\n    (\"a house\", \"has\", \"two windows\"),\n    (\"a house\", \"under\", \"a dark sky\"),\n    (\"a person\", \"walking down\", \"a path\"),\n    (\"a person\", \"walking in\", \"the dark\"),\n    (\"the silhouette of a person\", \"walking down\", \"a street\"),\n    (\"the silhouette of a person\", \"walking at\", \"night\"),\n    (\"the silhouette of a person\", \"walking down\", \"a path\"),\n    (\"a person\", \"walking down\", \"a path\"),\n    (\"a path\", \"in front of\", \"a brick building\"),\n    (\"a person\", \"is walking down\", \"a dark path\"),\n    (\"a dark path\", \"in front of\", \"a brick building\"),\n    (\"a man\", \"is walking down\", \"a dark path\"),\n    (\"a dark path\", \"in front of\", \"a red brick building\"),\n    (\"a man\", \"is walking down\", \"a path\"),\n    (\"a man\", \"walking at\", \"night\"),\n    (\"an old mansion\", \"has\", \"dark clouds in the sky\"),\n    (\"dark clouds\", \"in\", \"the sky\"),\n    (\"a mansion\", \"with\", \"a dark sky\"),\n    (\"a dark sky\", \"in front of\", \"a mansion\"),\n    (\"a dark and stormy night\", \"in front of\", \"a mansion\")\n]"
+   ]
+  },
+  "video7777": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "a plate with a piece of bread on it",
+    "a person is cutting a potato on a plate",
+    "a person slicing a piece of bread on a plate",
+    "a person is slicing a banana into a bowl",
+    "a person using a knife to cut a potato on a plate",
+    "a person slicing a potato on a plate",
+    "a person cutting a potato with a knife on a plate",
+    "a person cutting a potato with a knife",
+    "a person slicing a potato with a knife",
+    "a person is cutting up a potato on a plate",
+    "a person is slicing a potato on a plate",
+    "a person slicing a potato on a plate with a knife",
+    "a person is slicing a banana with a knife",
+    "a person is slicing a piece of bread on a plate",
+    "a person is cutting a banana with a knife"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 14,
+   "triples": [
+    [
+     "piece of bread",
+     "on",
+     "plate"
+    ],
+    [
+     "person",
+     "cutting",
+     "potato"
+    ],
+    [
+     "potato",
+     "on",
+     "plate"
+    ],
+    [
+     "person",
+     "slicing",
+     "piece of bread"
+    ],
+    [
+     "person",
+     "slicing",
+     "banana"
+    ],
+    [
+     "banana",
+     "into",
+     "bowl"
+    ],
+    [
+     "person",
+     "using",
+     "knife"
+    ],
+    [
+     "knife",
+     "used to cut",
+     "potato"
+    ],
+    [
+     "person",
+     "slicing",
+     "potato"
+    ],
+    [
+     "person",
+     "cutting with",
+     "knife"
+    ],
+    [
+     "person",
+     "slicing with",
+     "knife"
+    ],
+    [
+     "person",
+     "cutting up",
+     "potato"
+    ],
+    [
+     "person",
+     "slicing banana with",
+     "knife"
+    ],
+    [
+     "person",
+     "cutting banana with",
+     "knife"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"piece of bread\", \"on\", \"plate\"),\n    (\"person\", \"cutting\", \"potato\"),\n    (\"potato\", \"on\", \"plate\"),\n    (\"person\", \"slicing\", \"piece of bread\"),\n    (\"person\", \"slicing\", \"banana\"),\n    (\"banana\", \"into\", \"bowl\"),\n    (\"person\", \"using\", \"knife\"),\n    (\"knife\", \"used to cut\", \"potato\"),\n    (\"person\", \"slicing\", \"potato\"),\n    (\"person\", \"cutting with\", \"knife\"),\n    (\"person\", \"slicing with\", \"knife\"),\n    (\"person\", \"cutting up\", \"potato\"),\n    (\"person\", \"slicing banana with\", \"knife\"),\n    (\"person\", \"cutting banana with\", \"knife\")\n]"
+   ]
+  },
+  "video7920": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "a woman is standing next to a white horse",
+    "a woman is standing on a stage in front of a forest",
+    "a woman is standing on a stage in front of a curtain",
+    "a woman in a white dress standing on a stage",
+    "a woman in a white dress dancing on stage",
+    "a woman in a white dress is standing on stage"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 12,
+   "triples": [
+    [
+     "woman",
+     "is standing next to",
+     "white horse"
+    ],
+    [
+     "horse",
+     "is",
+     "white"
+    ],
+    [
+     "woman",
+     "is standing on",
+     "stage"
+    ],
+    [
+     "woman",
+     "in front of",
+     "forest"
+    ],
+    [
+     "stage",
+     "in front of",
+     "forest"
+    ],
+    [
+     "woman",
+     "in front of",
+     "curtain"
+    ],
+    [
+     "stage",
+     "in front of",
+     "curtain"
+    ],
+    [
+     "woman",
+     "in",
+     "white dress"
+    ],
+    [
+     "woman",
+     "wearing",
+     "white dress"
+    ],
+    [
+     "dress",
+     "is",
+     "white"
+    ],
+    [
+     "woman",
+     "standing on",
+     "stage"
+    ],
+    [
+     "woman",
+     "dancing on",
+     "stage"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"woman\", \"is standing next to\", \"white horse\"),\n    (\"horse\", \"is\", \"white\"),\n    (\"woman\", \"is standing on\", \"stage\"),\n    (\"woman\", \"in front of\", \"forest\"),\n    (\"stage\", \"in front of\", \"forest\"),\n    (\"woman\", \"in front of\", \"curtain\"),\n    (\"stage\", \"in front of\", \"curtain\"),\n    (\"woman\", \"in\", \"white dress\"),\n    (\"woman\", \"wearing\", \"white dress\"),\n    (\"dress\", \"is\", \"white\"),\n    (\"woman\", \"standing on\", \"stage\"),\n    (\"woman\", \"dancing on\", \"stage\")\n]"
+   ]
+  },
+  "video7976": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "the boy is wearing a black jacket",
+    "a boy holding a cell phone",
+    "a young boy playing an electric guitar in a room",
+    "a young boy playing an electric guitar in a kitchen",
+    "a man playing an electric guitar in a room",
+    "a young boy playing a guitar in a room"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 11,
+   "triples": [
+    [
+     "boy",
+     "is wearing",
+     "black jacket"
+    ],
+    [
+     "boy",
+     "holding",
+     "cell phone"
+    ],
+    [
+     "young boy",
+     "playing",
+     "electric guitar"
+    ],
+    [
+     "young boy",
+     "in",
+     "room"
+    ],
+    [
+     "young boy",
+     "in",
+     "kitchen"
+    ],
+    [
+     "man",
+     "playing",
+     "electric guitar"
+    ],
+    [
+     "man",
+     "in",
+     "room"
+    ],
+    [
+     "young boy",
+     "playing",
+     "guitar"
+    ],
+    [
+     "electric guitar",
+     "in",
+     "room"
+    ],
+    [
+     "electric guitar",
+     "in",
+     "kitchen"
+    ],
+    [
+     "guitar",
+     "in",
+     "room"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"boy\", \"is wearing\", \"black jacket\"),\n    (\"boy\", \"holding\", \"cell phone\"),\n    (\"young boy\", \"playing\", \"electric guitar\"),\n    (\"young boy\", \"in\", \"room\"),\n    (\"young boy\", \"in\", \"kitchen\"),\n    (\"man\", \"playing\", \"electric guitar\"),\n    (\"man\", \"in\", \"room\"),\n    (\"young boy\", \"playing\", \"guitar\"),\n    (\"electric guitar\", \"in\", \"room\"),\n    (\"electric guitar\", \"in\", \"kitchen\"),\n    (\"guitar\", \"in\", \"room\")\n]"
+   ]
+  },
+  "video7982": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "a man is standing in the middle of a living room",
+    "a man is standing in a living room",
+    "a man in a white shirt standing in front of a window",
+    "a man in a white shirt standing next to a window",
+    "a man in white shirt standing in front of a window",
+    "a man is standing in front of a window",
+    "a man in a white shirt looking out the window",
+    "an image of a man looking out of a window",
+    "a person pouring water into a glass",
+    "a red volkswagen polo parked in front of a house",
+    "the volkswagen polo is parked in front of a house",
+    "a man is standing in front of a red car"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 14,
+   "triples": [
+    [
+     "a man",
+     "is standing in the middle of",
+     "a living room"
+    ],
+    [
+     "a man",
+     "is standing in",
+     "a living room"
+    ],
+    [
+     "a man",
+     "wearing",
+     "a white shirt"
+    ],
+    [
+     "a man",
+     "standing in front of",
+     "a window"
+    ],
+    [
+     "a man",
+     "standing next to",
+     "a window"
+    ],
+    [
+     "a man",
+     "looking out",
+     "the window"
+    ],
+    [
+     "a man",
+     "looking out of",
+     "a window"
+    ],
+    [
+     "a person",
+     "pouring",
+     "water"
+    ],
+    [
+     "a person",
+     "pouring water into",
+     "a glass"
+    ],
+    [
+     "a red volkswagen polo",
+     "parked in front of",
+     "a house"
+    ],
+    [
+     "the volkswagen polo",
+     "is parked in front of",
+     "a house"
+    ],
+    [
+     "volkswagen polo",
+     "color",
+     "red"
+    ],
+    [
+     "a man",
+     "is standing in front of",
+     "a red car"
+    ],
+    [
+     "a car",
+     "color",
+     "red"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"a man\", \"is standing in the middle of\", \"a living room\"),\n    (\"a man\", \"is standing in\", \"a living room\"),\n    (\"a man\", \"wearing\", \"a white shirt\"),\n    (\"a man\", \"standing in front of\", \"a window\"),\n    (\"a man\", \"standing next to\", \"a window\"),\n    (\"a man\", \"looking out\", \"the window\"),\n    (\"a man\", \"looking out of\", \"a window\"),\n    (\"a person\", \"pouring\", \"water\"),\n    (\"a person\", \"pouring water into\", \"a glass\"),\n    (\"a red volkswagen polo\", \"parked in front of\", \"a house\"),\n    (\"the volkswagen polo\", \"is parked in front of\", \"a house\"),\n    (\"volkswagen polo\", \"color\", \"red\"),\n    (\"a man\", \"is standing in front of\", \"a red car\"),\n    (\"a car\", \"color\", \"red\")\n]"
+   ]
+  },
+  "video8087": {
+   "dataset": "MSRVTT",
+   "captions": [
+    "assassin's creed iii - elizabeth taylor dance",
+    "assassin's creed iii trailer",
+    "assassin's creed - how many fools can kill today?",
+    "assassin's creed - how many foods i ate today",
+    "assassin's creed - how many foods can kill today?",
+    "assassin's creed - too many to count",
+    "assassin's creed - don't get in my way",
+    "don't get in my way - taylor swift",
+    "don't get in my way - don't get in my way",
+    "don't get in my way music video",
+    "don't get in my way - taylor swift ft rihanna music video",
+    "don't get in my way - assassin's creed",
+    "ariana grande - don't get away",
+    "i shoot a moo in the throat with my bow",
+    "assassin's creed - i shoot a moor in the throat with my bow",
+    "assassin's creed - i shoot a moto in the throat with my bow",
+    "a woman in a dress is sitting next to a man in a wig",
+    "a woman in a dress and a man with a bow and arrow",
+    "assassin's creed assassin's creed assassin's creed assassi",
+    "assassin's creed - tomahawk chop",
+    "assassin's creed - tomahawk chop is my death blow",
+    "assassin's creed - tom hawk chops my death blow"
+   ],
+   "requests": 1,
+   "parsed": true,
+   "n_returned": 15,
+   "triples": [
+    [
+     "assassin's creed iii",
+     "has video type",
+     "trailer"
+    ],
+    [
+     "assassin's creed iii",
+     "associated with",
+     "elizabeth taylor dance"
+    ],
+    [
+     "don't get in my way",
+     "performer",
+     "taylor swift"
+    ],
+    [
+     "don't get in my way",
+     "featured artist",
+     "rihanna"
+    ],
+    [
+     "don't get in my way",
+     "media format",
+     "music video"
+    ],
+    [
+     "don't get in my way",
+     "associated with",
+     "assassin's creed"
+    ],
+    [
+     "ariana grande",
+     "performer of",
+     "don't get away"
+    ],
+    [
+     "woman in a dress",
+     "sitting next to",
+     "man in a wig"
+    ],
+    [
+     "woman",
+     "wearing",
+     "dress"
+    ],
+    [
+     "man",
+     "wearing",
+     "wig"
+    ],
+    [
+     "man",
+     "equipped with",
+     "bow and arrow"
+    ],
+    [
+     "assassin's creed",
+     "phrase",
+     "how many fools can kill today?"
+    ],
+    [
+     "assassin's creed",
+     "phrase",
+     "too many to count"
+    ],
+    [
+     "assassin's creed",
+     "phrase",
+     "don't get in my way"
+    ],
+    [
+     "assassin's creed",
+     "phrase",
+     "tomahawk chop"
+    ]
+   ],
+   "raw_answers": [
+    "[\n    (\"assassin's creed iii\", \"has video type\", \"trailer\"),\n    (\"assassin's creed iii\", \"associated with\", \"elizabeth taylor dance\"),\n    (\"don't get in my way\", \"performer\", \"taylor swift\"),\n    (\"don't get in my way\", \"featured artist\", \"rihanna\"),\n    (\"don't get in my way\", \"media format\", \"music video\"),\n    (\"don't get in my way\", \"associated with\", \"assassin's creed\"),\n    (\"ariana grande\", \"performer of\", \"don't get away\"),\n    (\"woman in a dress\", \"sitting next to\", \"man in a wig\"),\n    (\"woman\", \"wearing\", \"dress\"),\n    (\"man\", \"wearing\", \"wig\"),\n    (\"man\", \"equipped with\", \"bow and arrow\"),\n    (\"assassin's creed\", \"phrase\", \"how many fools can kill today?\"),\n    (\"assassin's creed\", \"phrase\", \"too many to count\"),\n    (\"assassin's creed\", \"phrase\", \"don't get in my way\"),\n    (\"assassin's creed\", \"phrase\", \"tomahawk chop\")\n]"
+   ]
+  }
+ }
+}
